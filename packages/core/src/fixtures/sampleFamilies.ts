@@ -1,0 +1,148 @@
+import type { CareerFamily } from "../types";
+
+export const sampleFamilies: CareerFamily[] = [
+  {
+    id: "frontend-engineer",
+    name: "Frontend Engineer",
+    category: "engineering",
+    subroles: ["React Engineer", "UI Engineer", "Web Engineer"],
+  },
+  {
+    id: "backend-engineer",
+    name: "Backend Engineer",
+    category: "engineering",
+    subroles: ["API Engineer", "Platform Engineer", "Services Engineer"],
+  },
+  {
+    id: "fullstack-engineer",
+    name: "Full Stack Engineer",
+    category: "engineering",
+    subroles: ["Product Engineer", "Startup Engineer", "Application Engineer"],
+  },
+  {
+    id: "mobile-engineer",
+    name: "Mobile Engineer",
+    category: "engineering",
+    subroles: ["iOS Engineer", "Android Engineer", "React Native Engineer"],
+  },
+  {
+    id: "data-engineer",
+    name: "Data Engineer",
+    category: "engineering",
+    subroles: ["ETL Engineer", "Analytics Engineer", "Data Platform Engineer"],
+  },
+  {
+    id: "devops-engineer",
+    name: "DevOps Engineer",
+    category: "engineering",
+    subroles: ["Cloud Engineer", "Site Reliability Engineer", "Infrastructure Engineer"],
+  },
+  {
+    id: "security-engineer",
+    name: "Security Engineer",
+    category: "engineering",
+    subroles: ["Application Security Engineer", "Security Analyst", "SOC Engineer"],
+  },
+  {
+    id: "test-engineer",
+    name: "Test Engineer",
+    category: "engineering",
+    subroles: ["QA Engineer", "Automation Engineer", "SDET"],
+  },
+  {
+    id: "product-manager",
+    name: "Product Manager",
+    category: "product",
+    subroles: ["Growth Product Manager", "Platform Product Manager", "Technical Product Manager"],
+  },
+  {
+    id: "product-operations",
+    name: "Product Operations",
+    category: "product",
+    subroles: ["Product Ops Manager", "Launch Manager", "Insights Manager"],
+  },
+  {
+    id: "project-manager",
+    name: "Project Manager",
+    category: "operations",
+    subroles: ["Program Manager", "Delivery Manager", "Implementation Manager"],
+  },
+  {
+    id: "business-operations",
+    name: "Business Operations",
+    category: "operations",
+    subroles: ["Strategy Associate", "Operations Analyst", "Chief of Staff"],
+  },
+  {
+    id: "hr",
+    name: "Human Resources",
+    category: "operations",
+    subroles: ["HR Generalist", "Talent Partner", "People Operations Specialist"],
+  },
+  {
+    id: "recruiter",
+    name: "Recruiter",
+    category: "operations",
+    subroles: ["Technical Recruiter", "Sourcer", "Talent Acquisition Partner"],
+  },
+  {
+    id: "finance-operations",
+    name: "Finance Operations",
+    category: "operations",
+    subroles: ["Revenue Operations Analyst", "Billing Specialist", "FP&A Analyst"],
+  },
+  {
+    id: "sales-manager",
+    name: "Sales Manager",
+    category: "sales",
+    subroles: ["Account Executive Manager", "Regional Sales Manager", "Inside Sales Manager"],
+  },
+  {
+    id: "account-executive",
+    name: "Account Executive",
+    category: "sales",
+    subroles: ["Mid-Market AE", "Enterprise AE", "Commercial AE"],
+  },
+  {
+    id: "sales-development",
+    name: "Sales Development",
+    category: "sales",
+    subroles: ["SDR", "BDR", "Outbound Representative"],
+  },
+  {
+    id: "customer-success",
+    name: "Customer Success",
+    category: "support",
+    subroles: ["Customer Success Manager", "Onboarding Specialist", "Renewals Manager"],
+  },
+  {
+    id: "support-specialist",
+    name: "Support Specialist",
+    category: "support",
+    subroles: ["Technical Support Specialist", "Service Desk Analyst", "Support Engineer"],
+  },
+  {
+    id: "ux-designer",
+    name: "UX Designer",
+    category: "design",
+    subroles: ["Product Designer", "Interaction Designer", "UX Researcher"],
+  },
+  {
+    id: "visual-designer",
+    name: "Visual Designer",
+    category: "design",
+    subroles: ["Brand Designer", "Marketing Designer", "Motion Designer"],
+  },
+  {
+    id: "data-analyst",
+    name: "Data Analyst",
+    category: "operations",
+    subroles: ["Business Analyst", "Reporting Analyst", "Insights Analyst"],
+  },
+  {
+    id: "content-marketer",
+    name: "Content Marketer",
+    category: "sales",
+    subroles: ["SEO Specialist", "Content Strategist", "Lifecycle Marketer"],
+  },
+];
