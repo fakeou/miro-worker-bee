@@ -1,0 +1,23 @@
+{
+  "name": "miro-worker-bee",
+  "private": true,
+  "scripts": {
+    "build:data": "tsx scripts/build-reference-data.ts",
+    "build": "pnpm build:data && pnpm -r build",
+    "test": "vitest run",
+    "dev:web": "pnpm --filter @career-trends/web dev"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.5",
+    "vitest": "^3.1.1"
+  }
+}
