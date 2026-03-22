@@ -187,7 +187,10 @@ Create `package.json` scripts that reference missing workspaces first:
 - [ ] **Step 2: Run the workspace test command to confirm setup is incomplete**
 
 Run: `pnpm test`
-Expected: FAIL because no workspace packages or test config exist yet
+Expected: FAIL because the workspace is incomplete.
+Accept either:
+- `vitest: command not found` before dependencies are installed, or
+- a workspace/config-related Vitest failure if dependencies are already present
 
 - [ ] **Step 3: Add workspace config and shared TS config**
 
@@ -231,7 +234,10 @@ export default defineWorkspace([
 - [ ] **Step 5: Run test command again**
 
 Run: `pnpm test`
-Expected: FAIL with missing package-level configs, proving the root workspace is wired
+Expected: FAIL because package-level configs and workspace packages are still missing.
+Accept either:
+- the same dependency/bootstrap failure if dependencies are still not installed, or
+- a workspace/package-level configuration failure once dependencies are available
 
 - [ ] **Step 6: Commit**
 
