@@ -10,6 +10,15 @@ describe("sample family coverage", () => {
 });
 
 describe("raw job fixtures", () => {
+  it("cover every sample family at least once", () => {
+    const coveredFamilyIds = new Set(rawJobs.map((job) => job.familyId));
+    const uncoveredFamilies = sampleFamilies
+      .map((family) => family.id)
+      .filter((familyId) => !coveredFamilyIds.has(familyId));
+
+    expect(uncoveredFamilies).toEqual([]);
+  });
+
   it("include duplicates and repeat coverage for trend-oriented families", () => {
     expect(rawJobs.length).toBeGreaterThanOrEqual(12);
 
