@@ -1,6 +1,7 @@
 {
   "name": "miro-worker-bee",
   "private": true,
+  "packageManager": "pnpm@9.11.0",
   "scripts": {
     "build:data": "tsx scripts/build-reference-data.ts",
     "build": "pnpm build:data && pnpm -r build",
