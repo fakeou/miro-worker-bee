@@ -35,6 +35,17 @@ export const rawJobs: RawJobPosting[] = [
     window: "30d",
   },
   {
+    id: "job-frontend-4",
+    title: "Frontend Engineer",
+    company: "Northstar Labs",
+    city: "San Francisco, CA",
+    salaryMin: 145000,
+    salaryMax: 175000,
+    postedAt: "2026-03-08T09:00:00.000Z",
+    familyId: "frontend-engineer",
+    window: "30d",
+  },
+  {
     id: "job-product-1",
     title: "Senior Product Manager",
     company: "Signal Peak",

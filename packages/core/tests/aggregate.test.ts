@@ -31,4 +31,17 @@ describe("raw job fixtures", () => {
 
     expect(duplicatePosting.length).toBeGreaterThanOrEqual(2);
   });
+
+  it("include at least one same-window duplicate signature", () => {
+    const sameWindowDuplicate = rawJobs.filter(
+      (job) =>
+        job.familyId === "frontend-engineer" &&
+        job.window === "30d" &&
+        job.title === "Frontend Engineer" &&
+        job.company === "Northstar Labs" &&
+        job.city === "San Francisco, CA",
+    );
+
+    expect(sameWindowDuplicate.length).toBeGreaterThanOrEqual(2);
+  });
 });
