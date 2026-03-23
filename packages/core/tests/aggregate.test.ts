@@ -69,6 +69,22 @@ describe("buildHomepagePayload", () => {
     expect(result.gainers).toHaveLength(5);
     expect(result.losers).toHaveLength(5);
   });
+
+  it("keeps zero-sample windows neutral instead of treating them as losers", () => {
+    const result = buildHomepagePayload(rawJobs, sampleFamilies, "30d");
+    const fullstackCard = result.cards.find(
+      (card) => card.careerFamilyId === "fullstack-engineer",
+    );
+
+    expect(fullstackCard).toMatchObject({
+      careerFamilyId: "fullstack-engineer",
+      confidence: "low",
+      dedupedJobCount: 0,
+      trendIndex: 0,
+      trendChangePct: 0,
+      salaryChangePct: null,
+    });
+  });
 });
 
 describe("buildCareerDetailPayload", () => {

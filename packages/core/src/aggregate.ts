@@ -112,6 +112,18 @@ const getWindowMetrics = (
   return Object.fromEntries(
     TIME_WINDOWS.map((window) => {
       const metrics = baseMetrics[window];
+      if (metrics.dedupedJobCount === 0) {
+        return [
+          window,
+          {
+            ...metrics,
+            salaryChangePct: null,
+            trendIndex: 0,
+            trendChangePct: 0,
+          } satisfies WindowMetrics,
+        ];
+      }
+
       const jobDeltaPct =
         postingsBaseline === 0
           ? 0

@@ -5,8 +5,8 @@
     {
       "careerFamilyId": "frontend-engineer",
       "careerFamilyName": "Frontend Engineer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -15,8 +15,8 @@
     {
       "careerFamilyId": "backend-engineer",
       "careerFamilyName": "Backend Engineer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -25,8 +25,8 @@
     {
       "careerFamilyId": "fullstack-engineer",
       "careerFamilyName": "Full Stack Engineer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -45,8 +45,8 @@
     {
       "careerFamilyId": "data-engineer",
       "careerFamilyName": "Data Engineer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -55,8 +55,8 @@
     {
       "careerFamilyId": "devops-engineer",
       "careerFamilyName": "DevOps Engineer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -95,8 +95,8 @@
     {
       "careerFamilyId": "product-operations",
       "careerFamilyName": "Product Operations",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -105,8 +105,8 @@
     {
       "careerFamilyId": "project-manager",
       "careerFamilyName": "Project Manager",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -115,8 +115,8 @@
     {
       "careerFamilyId": "business-operations",
       "careerFamilyName": "Business Operations",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -125,8 +125,8 @@
     {
       "careerFamilyId": "hr",
       "careerFamilyName": "Human Resources",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -135,8 +135,8 @@
     {
       "careerFamilyId": "recruiter",
       "careerFamilyName": "Recruiter",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -145,8 +145,8 @@
     {
       "careerFamilyId": "finance-operations",
       "careerFamilyName": "Finance Operations",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -165,8 +165,8 @@
     {
       "careerFamilyId": "account-executive",
       "careerFamilyName": "Account Executive",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -175,8 +175,8 @@
     {
       "careerFamilyId": "sales-development",
       "careerFamilyName": "Sales Development",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -205,8 +205,8 @@
     {
       "careerFamilyId": "ux-designer",
       "careerFamilyName": "UX Designer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -215,8 +215,8 @@
     {
       "careerFamilyId": "visual-designer",
       "careerFamilyName": "Visual Designer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -225,8 +225,8 @@
     {
       "careerFamilyId": "data-analyst",
       "careerFamilyName": "Data Analyst",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -235,8 +235,8 @@
     {
       "careerFamilyId": "content-marketer",
       "careerFamilyName": "Content Marketer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,
@@ -275,12 +275,44 @@
       "confidence": "low"
     },
     {
-      "careerFamilyId": "sales-manager",
-      "careerFamilyName": "Sales Manager",
-      "trendChangePct": -35,
-      "trendIndex": -35,
+      "careerFamilyId": "frontend-engineer",
+      "careerFamilyName": "Frontend Engineer",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "backend-engineer",
+      "careerFamilyName": "Backend Engineer",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    }
+  ],
+  "losers": [
+    {
+      "careerFamilyId": "test-engineer",
+      "careerFamilyName": "Test Engineer",
+      "trendChangePct": -59.9,
+      "trendIndex": -59.9,
       "dedupedJobCount": 1,
       "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "customer-success",
+      "careerFamilyName": "Customer Success",
+      "trendChangePct": -58.91,
+      "trendIndex": -58.91,
+      "dedupedJobCount": 1,
+      "salaryChangePct": -4.55,
       "sampleSize": 1,
       "confidence": "low"
     },
@@ -293,54 +325,22 @@
       "salaryChangePct": 3.61,
       "sampleSize": 1,
       "confidence": "low"
-    }
-  ],
-  "losers": [
+    },
+    {
+      "careerFamilyId": "sales-manager",
+      "careerFamilyName": "Sales Manager",
+      "trendChangePct": -35,
+      "trendIndex": -35,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
     {
       "careerFamilyId": "content-marketer",
       "careerFamilyName": "Content Marketer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
-      "dedupedJobCount": 0,
-      "salaryChangePct": null,
-      "sampleSize": 0,
-      "confidence": "low"
-    },
-    {
-      "careerFamilyId": "data-analyst",
-      "careerFamilyName": "Data Analyst",
-      "trendChangePct": -70,
-      "trendIndex": -70,
-      "dedupedJobCount": 0,
-      "salaryChangePct": null,
-      "sampleSize": 0,
-      "confidence": "low"
-    },
-    {
-      "careerFamilyId": "visual-designer",
-      "careerFamilyName": "Visual Designer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
-      "dedupedJobCount": 0,
-      "salaryChangePct": null,
-      "sampleSize": 0,
-      "confidence": "low"
-    },
-    {
-      "careerFamilyId": "ux-designer",
-      "careerFamilyName": "UX Designer",
-      "trendChangePct": -70,
-      "trendIndex": -70,
-      "dedupedJobCount": 0,
-      "salaryChangePct": null,
-      "sampleSize": 0,
-      "confidence": "low"
-    },
-    {
-      "careerFamilyId": "sales-development",
-      "careerFamilyName": "Sales Development",
-      "trendChangePct": -70,
-      "trendIndex": -70,
+      "trendChangePct": 0,
+      "trendIndex": 0,
       "dedupedJobCount": 0,
       "salaryChangePct": null,
       "sampleSize": 0,

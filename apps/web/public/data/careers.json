@@ -29,7 +29,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -80,7 +80,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -92,7 +92,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -129,8 +129,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -145,13 +145,13 @@
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -196,8 +196,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -206,13 +206,13 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -273,7 +273,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -285,7 +285,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -332,7 +332,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -344,7 +344,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -381,8 +381,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -391,13 +391,13 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -448,8 +448,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -464,7 +464,7 @@
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -576,7 +576,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -588,7 +588,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -627,7 +627,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -639,7 +639,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -686,7 +686,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -698,7 +698,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -745,7 +745,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -757,7 +757,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -804,7 +804,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -816,7 +816,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -863,7 +863,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -875,7 +875,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -922,7 +922,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -981,7 +981,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -993,7 +993,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -1030,8 +1030,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -1046,13 +1046,13 @@
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -1148,8 +1148,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -1158,13 +1158,13 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -1217,7 +1217,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -1229,7 +1229,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -1268,7 +1268,7 @@
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
@@ -1280,7 +1280,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -1331,7 +1331,7 @@
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
@@ -1368,8 +1368,8 @@
       "updatedAt": "2026-03-19T12:10:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -70,
-        "trendIndex": -70,
+        "trendChangePct": 0,
+        "trendIndex": 0,
         "dedupedJobCount": 0,
         "salaryChangePct": null,
         "sampleSize": 0,
@@ -1384,13 +1384,13 @@
         },
         {
           "label": "30d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         },
         {
           "label": "90d",
-          "trendIndex": -70,
+          "trendIndex": 0,
           "dedupedJobCount": 0,
           "salaryChangePct": null
         }
