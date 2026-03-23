@@ -1,0 +1,350 @@
+{
+  "timeWindow": "90d",
+  "updatedAt": "2026-03-19T12:10:00.000Z",
+  "cards": [
+    {
+      "careerFamilyId": "frontend-engineer",
+      "careerFamilyName": "Frontend Engineer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "backend-engineer",
+      "careerFamilyName": "Backend Engineer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "fullstack-engineer",
+      "careerFamilyName": "Full Stack Engineer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "mobile-engineer",
+      "careerFamilyName": "Mobile Engineer",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "data-engineer",
+      "careerFamilyName": "Data Engineer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "devops-engineer",
+      "careerFamilyName": "DevOps Engineer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "security-engineer",
+      "careerFamilyName": "Security Engineer",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "test-engineer",
+      "careerFamilyName": "Test Engineer",
+      "trendChangePct": -59.9,
+      "trendIndex": -59.9,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "product-manager",
+      "careerFamilyName": "Product Manager",
+      "trendChangePct": -56.46,
+      "trendIndex": -56.46,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 3.61,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "product-operations",
+      "careerFamilyName": "Product Operations",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "project-manager",
+      "careerFamilyName": "Project Manager",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "business-operations",
+      "careerFamilyName": "Business Operations",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "hr",
+      "careerFamilyName": "Human Resources",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "recruiter",
+      "careerFamilyName": "Recruiter",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "finance-operations",
+      "careerFamilyName": "Finance Operations",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "sales-manager",
+      "careerFamilyName": "Sales Manager",
+      "trendChangePct": -35,
+      "trendIndex": -35,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "account-executive",
+      "careerFamilyName": "Account Executive",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "sales-development",
+      "careerFamilyName": "Sales Development",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "customer-success",
+      "careerFamilyName": "Customer Success",
+      "trendChangePct": -58.91,
+      "trendIndex": -58.91,
+      "dedupedJobCount": 1,
+      "salaryChangePct": -4.55,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "support-specialist",
+      "careerFamilyName": "Support Specialist",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "ux-designer",
+      "careerFamilyName": "UX Designer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "visual-designer",
+      "careerFamilyName": "Visual Designer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "data-analyst",
+      "careerFamilyName": "Data Analyst",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "content-marketer",
+      "careerFamilyName": "Content Marketer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    }
+  ],
+  "gainers": [
+    {
+      "careerFamilyId": "mobile-engineer",
+      "careerFamilyName": "Mobile Engineer",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "security-engineer",
+      "careerFamilyName": "Security Engineer",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "support-specialist",
+      "careerFamilyName": "Support Specialist",
+      "trendChangePct": 0,
+      "trendIndex": 0,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "sales-manager",
+      "careerFamilyName": "Sales Manager",
+      "trendChangePct": -35,
+      "trendIndex": -35,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 0,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "product-manager",
+      "careerFamilyName": "Product Manager",
+      "trendChangePct": -56.46,
+      "trendIndex": -56.46,
+      "dedupedJobCount": 1,
+      "salaryChangePct": 3.61,
+      "sampleSize": 1,
+      "confidence": "low"
+    }
+  ],
+  "losers": [
+    {
+      "careerFamilyId": "content-marketer",
+      "careerFamilyName": "Content Marketer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "data-analyst",
+      "careerFamilyName": "Data Analyst",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "visual-designer",
+      "careerFamilyName": "Visual Designer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "ux-designer",
+      "careerFamilyName": "UX Designer",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    },
+    {
+      "careerFamilyId": "sales-development",
+      "careerFamilyName": "Sales Development",
+      "trendChangePct": -70,
+      "trendIndex": -70,
+      "dedupedJobCount": 0,
+      "salaryChangePct": null,
+      "sampleSize": 0,
+      "confidence": "low"
+    }
+  ]
+}

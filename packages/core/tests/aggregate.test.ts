@@ -1,4 +1,8 @@
 import { describe, expect, it } from "vitest";
+import {
+  buildCareerDetailPayload,
+  buildHomepagePayload,
+} from "../src/aggregate";
 import { rawJobs } from "../src/fixtures/rawJobs";
 import { sampleFamilies } from "../src/fixtures/sampleFamilies";
 
@@ -52,5 +56,68 @@ describe("raw job fixtures", () => {
     );
 
     expect(sameWindowDuplicate.length).toBeGreaterThanOrEqual(2);
+  });
+});
+
+describe("buildHomepagePayload", () => {
+  it("returns cards plus top and bottom five rankings for the 30d window", () => {
+    const result = buildHomepagePayload(rawJobs, sampleFamilies, "30d");
+
+    expect(result.timeWindow).toBe("30d");
+    expect(result.updatedAt).toBe("2026-03-19T12:10:00.000Z");
+    expect(result.cards).toHaveLength(sampleFamilies.length);
+    expect(result.gainers).toHaveLength(5);
+    expect(result.losers).toHaveLength(5);
+  });
+});
+
+describe("buildCareerDetailPayload", () => {
+  it("returns the complete detail structure for one family", () => {
+    const result = buildCareerDetailPayload(
+      rawJobs,
+      sampleFamilies,
+      "frontend-engineer",
+    );
+
+    expect(result).toMatchObject({
+      careerFamilyId: "frontend-engineer",
+      careerFamilyName: "Frontend Engineer",
+      updatedAt: "2026-03-19T12:10:00.000Z",
+      summary: {
+        dedupedJobCount: 2,
+        sampleSize: 2,
+        confidence: "medium",
+      },
+      skillChanges: {
+        rising: [],
+        falling: [],
+        fastestChanging: [],
+      },
+      adjacentCareerFamilies: [
+        {
+          careerFamilyId: "backend-engineer",
+          careerFamilyName: "Backend Engineer",
+        },
+        {
+          careerFamilyId: "fullstack-engineer",
+          careerFamilyName: "Full Stack Engineer",
+        },
+        {
+          careerFamilyId: "mobile-engineer",
+          careerFamilyName: "Mobile Engineer",
+        },
+      ],
+    });
+
+    expect(result.trendSeries).toHaveLength(3);
+    expect(result.trendSeries.map((point) => point.label)).toEqual([
+      "7d",
+      "30d",
+      "90d",
+    ]);
+    expect(result.subroleClusters).toEqual([
+      { name: "Frontend Engineer", jobCount: 1 },
+      { name: "Senior Frontend Engineer", jobCount: 1 },
+    ]);
   });
 });

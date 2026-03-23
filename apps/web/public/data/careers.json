@@ -1,0 +1,1409 @@
+{
+  "updatedAt": "2026-03-19T12:10:00.000Z",
+  "careers": [
+    {
+      "careerFamilyId": "frontend-engineer",
+      "careerFamilyName": "Frontend Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -24.33,
+        "trendIndex": -24.33,
+        "dedupedJobCount": 2,
+        "salaryChangePct": 3.76,
+        "sampleSize": 2,
+        "confidence": "medium"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 24.33,
+          "dedupedJobCount": 1,
+          "salaryChangePct": -3.76
+        },
+        {
+          "label": "30d",
+          "trendIndex": -24.33,
+          "dedupedJobCount": 2,
+          "salaryChangePct": 3.76
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Frontend Engineer",
+          "jobCount": 1
+        },
+        {
+          "name": "Senior Frontend Engineer",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        },
+        {
+          "careerFamilyId": "mobile-engineer",
+          "careerFamilyName": "Mobile Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "backend-engineer",
+      "careerFamilyName": "Backend Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Backend Engineer",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        },
+        {
+          "careerFamilyId": "mobile-engineer",
+          "careerFamilyName": "Mobile Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "fullstack-engineer",
+      "careerFamilyName": "Full Stack Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Product Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "Startup Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "Application Engineer",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "mobile-engineer",
+          "careerFamilyName": "Mobile Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "mobile-engineer",
+      "careerFamilyName": "Mobile Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "iOS Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "Android Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "React Native Engineer",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "data-engineer",
+      "careerFamilyName": "Data Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Data Engineer",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "devops-engineer",
+      "careerFamilyName": "DevOps Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "DevOps Engineer",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "security-engineer",
+      "careerFamilyName": "Security Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Application Security Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "Security Analyst",
+          "jobCount": 0
+        },
+        {
+          "name": "SOC Engineer",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "test-engineer",
+      "careerFamilyName": "Test Engineer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 59.9,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": -59.9,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "QA Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "Automation Engineer",
+          "jobCount": 0
+        },
+        {
+          "name": "SDET",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "frontend-engineer",
+          "careerFamilyName": "Frontend Engineer"
+        },
+        {
+          "careerFamilyId": "backend-engineer",
+          "careerFamilyName": "Backend Engineer"
+        },
+        {
+          "careerFamilyId": "fullstack-engineer",
+          "careerFamilyName": "Full Stack Engineer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "product-manager",
+      "careerFamilyName": "Product Manager",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -31.54,
+        "trendIndex": -31.54,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 3.61,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 88,
+          "dedupedJobCount": 1,
+          "salaryChangePct": -7.22
+        },
+        {
+          "label": "30d",
+          "trendIndex": -31.54,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 3.61
+        },
+        {
+          "label": "90d",
+          "trendIndex": -56.46,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 3.61
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Senior Product Manager",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "product-operations",
+          "careerFamilyName": "Product Operations"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "product-operations",
+      "careerFamilyName": "Product Operations",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Product Operations Manager",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "product-manager",
+          "careerFamilyName": "Product Manager"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "project-manager",
+      "careerFamilyName": "Project Manager",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Project Manager",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "business-operations",
+          "careerFamilyName": "Business Operations"
+        },
+        {
+          "careerFamilyId": "hr",
+          "careerFamilyName": "Human Resources"
+        },
+        {
+          "careerFamilyId": "recruiter",
+          "careerFamilyName": "Recruiter"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "business-operations",
+      "careerFamilyName": "Business Operations",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Business Operations Analyst",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "project-manager",
+          "careerFamilyName": "Project Manager"
+        },
+        {
+          "careerFamilyId": "hr",
+          "careerFamilyName": "Human Resources"
+        },
+        {
+          "careerFamilyId": "recruiter",
+          "careerFamilyName": "Recruiter"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "hr",
+      "careerFamilyName": "Human Resources",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "People Operations Specialist",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "project-manager",
+          "careerFamilyName": "Project Manager"
+        },
+        {
+          "careerFamilyId": "business-operations",
+          "careerFamilyName": "Business Operations"
+        },
+        {
+          "careerFamilyId": "recruiter",
+          "careerFamilyName": "Recruiter"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "recruiter",
+      "careerFamilyName": "Recruiter",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Technical Recruiter",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "project-manager",
+          "careerFamilyName": "Project Manager"
+        },
+        {
+          "careerFamilyId": "business-operations",
+          "careerFamilyName": "Business Operations"
+        },
+        {
+          "careerFamilyId": "hr",
+          "careerFamilyName": "Human Resources"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "finance-operations",
+      "careerFamilyName": "Finance Operations",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Finance Operations Analyst",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "project-manager",
+          "careerFamilyName": "Project Manager"
+        },
+        {
+          "careerFamilyId": "business-operations",
+          "careerFamilyName": "Business Operations"
+        },
+        {
+          "careerFamilyId": "hr",
+          "careerFamilyName": "Human Resources"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "sales-manager",
+      "careerFamilyName": "Sales Manager",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 35,
+        "trendIndex": 35,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 35,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -35,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Sales Manager",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "account-executive",
+          "careerFamilyName": "Account Executive"
+        },
+        {
+          "careerFamilyId": "sales-development",
+          "careerFamilyName": "Sales Development"
+        },
+        {
+          "careerFamilyId": "content-marketer",
+          "careerFamilyName": "Content Marketer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "account-executive",
+      "careerFamilyName": "Account Executive",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Account Executive",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "sales-manager",
+          "careerFamilyName": "Sales Manager"
+        },
+        {
+          "careerFamilyId": "sales-development",
+          "careerFamilyName": "Sales Development"
+        },
+        {
+          "careerFamilyId": "content-marketer",
+          "careerFamilyName": "Content Marketer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "sales-development",
+      "careerFamilyName": "Sales Development",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "SDR",
+          "jobCount": 0
+        },
+        {
+          "name": "BDR",
+          "jobCount": 0
+        },
+        {
+          "name": "Outbound Representative",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "sales-manager",
+          "careerFamilyName": "Sales Manager"
+        },
+        {
+          "careerFamilyId": "account-executive",
+          "careerFamilyName": "Account Executive"
+        },
+        {
+          "careerFamilyId": "content-marketer",
+          "careerFamilyName": "Content Marketer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "customer-success",
+      "careerFamilyName": "Customer Success",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -33.99,
+        "trendIndex": -33.99,
+        "dedupedJobCount": 1,
+        "salaryChangePct": -4.55,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 92.9,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 9.09
+        },
+        {
+          "label": "30d",
+          "trendIndex": -33.99,
+          "dedupedJobCount": 1,
+          "salaryChangePct": -4.55
+        },
+        {
+          "label": "90d",
+          "trendIndex": -58.91,
+          "dedupedJobCount": 1,
+          "salaryChangePct": -4.55
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Customer Success Manager",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "support-specialist",
+          "careerFamilyName": "Support Specialist"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "support-specialist",
+      "careerFamilyName": "Support Specialist",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Technical Support Specialist",
+          "jobCount": 0
+        },
+        {
+          "name": "Service Desk Analyst",
+          "jobCount": 0
+        },
+        {
+          "name": "Support Engineer",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "customer-success",
+          "careerFamilyName": "Customer Success"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "ux-designer",
+      "careerFamilyName": "UX Designer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "UX Designer",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "visual-designer",
+          "careerFamilyName": "Visual Designer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "visual-designer",
+      "careerFamilyName": "Visual Designer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": 0,
+        "trendIndex": 0,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 0,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "30d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Visual Designer",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "ux-designer",
+          "careerFamilyName": "UX Designer"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "data-analyst",
+      "careerFamilyName": "Data Analyst",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -41.72,
+        "trendIndex": -41.72,
+        "dedupedJobCount": 1,
+        "salaryChangePct": 5.98,
+        "sampleSize": 1,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 41.72,
+          "dedupedJobCount": 1,
+          "salaryChangePct": -5.98
+        },
+        {
+          "label": "30d",
+          "trendIndex": -41.72,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 5.98
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "Senior Data Analyst",
+          "jobCount": 1
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "project-manager",
+          "careerFamilyName": "Project Manager"
+        },
+        {
+          "careerFamilyId": "business-operations",
+          "careerFamilyName": "Business Operations"
+        },
+        {
+          "careerFamilyId": "hr",
+          "careerFamilyName": "Human Resources"
+        }
+      ]
+    },
+    {
+      "careerFamilyId": "content-marketer",
+      "careerFamilyName": "Content Marketer",
+      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "summary": {
+        "trendChangePct": -70,
+        "trendIndex": -70,
+        "dedupedJobCount": 0,
+        "salaryChangePct": null,
+        "sampleSize": 0,
+        "confidence": "low"
+      },
+      "trendSeries": [
+        {
+          "label": "7d",
+          "trendIndex": 0,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 0
+        },
+        {
+          "label": "30d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        },
+        {
+          "label": "90d",
+          "trendIndex": -70,
+          "dedupedJobCount": 0,
+          "salaryChangePct": null
+        }
+      ],
+      "subroleClusters": [
+        {
+          "name": "SEO Specialist",
+          "jobCount": 0
+        },
+        {
+          "name": "Content Strategist",
+          "jobCount": 0
+        },
+        {
+          "name": "Lifecycle Marketer",
+          "jobCount": 0
+        }
+      ],
+      "skillChanges": {
+        "rising": [],
+        "falling": [],
+        "fastestChanging": []
+      },
+      "adjacentCareerFamilies": [
+        {
+          "careerFamilyId": "sales-manager",
+          "careerFamilyName": "Sales Manager"
+        },
+        {
+          "careerFamilyId": "account-executive",
+          "careerFamilyName": "Account Executive"
+        },
+        {
+          "careerFamilyId": "sales-development",
+          "careerFamilyName": "Sales Development"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "updatedAt": "2026-03-19T12:10:00.000Z",
+  "trendFormulaVersion": "v1-weighted-deltas",
+  "weights": {
+    "jobDeltaPct": 0.7,
+    "salaryDeltaPct": 0.3
+  },
+  "confidenceRules": {
+    "high": "sampleSize >= 3",
+    "medium": "sampleSize === 2",
+    "low": "sampleSize <= 1"
+  },
+  "notes": [
+    "Each family is deduplicated within each time window before aggregation.",
+    "Job demand is normalized as postings-per-day for 7d, 30d, and 90d windows.",
+    "jobDeltaPct compares the current window against the average postings-per-day across the family's windows with postings.",
+    "salaryDeltaPct compares the current window median salary against the average median salary across the family's windows with salary data.",
+    "If the current window does not have enough salary data, salaryDeltaPct is treated as 0 for trend scoring and salaryChangePct is emitted as null.",
+    "trendChangePct matches trendIndex in V1 for a single deterministic score."
+  ]
+}
