@@ -248,6 +248,7 @@ export const buildCareerDetailPayload = (
     careerFamilyId: family.id,
     careerFamilyName: family.name,
     updatedAt: getUpdatedAt(jobs),
+    confidence: metricsByWindow[summaryWindow].confidence,
     summary: toCareerSummary(metricsByWindow[summaryWindow]),
     trendSeries,
     subroleClusters: buildSubroleClusters(

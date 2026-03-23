@@ -83,6 +83,7 @@ describe("buildCareerDetailPayload", () => {
       careerFamilyId: "frontend-engineer",
       careerFamilyName: "Frontend Engineer",
       updatedAt: "2026-03-19T12:10:00.000Z",
+      confidence: "medium",
       summary: {
         dedupedJobCount: 2,
         sampleSize: 2,

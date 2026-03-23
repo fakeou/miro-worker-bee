@@ -5,6 +5,7 @@
       "careerFamilyId": "frontend-engineer",
       "careerFamilyName": "Frontend Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "medium",
       "summary": {
         "trendChangePct": -24.33,
         "trendIndex": -24.33,
@@ -67,6 +68,7 @@
       "careerFamilyId": "backend-engineer",
       "careerFamilyName": "Backend Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -125,6 +127,7 @@
       "careerFamilyId": "fullstack-engineer",
       "careerFamilyName": "Full Stack Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,
@@ -191,6 +194,7 @@
       "careerFamilyId": "mobile-engineer",
       "careerFamilyName": "Mobile Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,
@@ -257,6 +261,7 @@
       "careerFamilyId": "data-engineer",
       "careerFamilyName": "Data Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -315,6 +320,7 @@
       "careerFamilyId": "devops-engineer",
       "careerFamilyName": "DevOps Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -373,6 +379,7 @@
       "careerFamilyId": "security-engineer",
       "careerFamilyName": "Security Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,
@@ -439,6 +446,7 @@
       "careerFamilyId": "test-engineer",
       "careerFamilyName": "Test Engineer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,
@@ -505,6 +513,7 @@
       "careerFamilyId": "product-manager",
       "careerFamilyName": "Product Manager",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -31.54,
         "trendIndex": -31.54,
@@ -555,6 +564,7 @@
       "careerFamilyId": "product-operations",
       "careerFamilyName": "Product Operations",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -605,6 +615,7 @@
       "careerFamilyId": "project-manager",
       "careerFamilyName": "Project Manager",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -663,6 +674,7 @@
       "careerFamilyId": "business-operations",
       "careerFamilyName": "Business Operations",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -721,6 +733,7 @@
       "careerFamilyId": "hr",
       "careerFamilyName": "Human Resources",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -779,6 +792,7 @@
       "careerFamilyId": "recruiter",
       "careerFamilyName": "Recruiter",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -837,6 +851,7 @@
       "careerFamilyId": "finance-operations",
       "careerFamilyName": "Finance Operations",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -895,6 +910,7 @@
       "careerFamilyId": "sales-manager",
       "careerFamilyName": "Sales Manager",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 35,
         "trendIndex": 35,
@@ -953,6 +969,7 @@
       "careerFamilyId": "account-executive",
       "careerFamilyName": "Account Executive",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -1011,6 +1028,7 @@
       "careerFamilyId": "sales-development",
       "careerFamilyName": "Sales Development",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,
@@ -1077,6 +1095,7 @@
       "careerFamilyId": "customer-success",
       "careerFamilyName": "Customer Success",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -33.99,
         "trendIndex": -33.99,
@@ -1127,6 +1146,7 @@
       "careerFamilyId": "support-specialist",
       "careerFamilyName": "Support Specialist",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,
@@ -1185,6 +1205,7 @@
       "careerFamilyId": "ux-designer",
       "careerFamilyName": "UX Designer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -1235,6 +1256,7 @@
       "careerFamilyId": "visual-designer",
       "careerFamilyName": "Visual Designer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": 0,
         "trendIndex": 0,
@@ -1285,6 +1307,7 @@
       "careerFamilyId": "data-analyst",
       "careerFamilyName": "Data Analyst",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -41.72,
         "trendIndex": -41.72,
@@ -1343,6 +1366,7 @@
       "careerFamilyId": "content-marketer",
       "careerFamilyName": "Content Marketer",
       "updatedAt": "2026-03-19T12:10:00.000Z",
+      "confidence": "low",
       "summary": {
         "trendChangePct": -70,
         "trendIndex": -70,

@@ -91,6 +91,7 @@ export interface CareerDetailPayload {
   careerFamilyId: string;
   careerFamilyName: string;
   updatedAt: string;
+  confidence: ConfidenceLevel;
   summary: CareerSummary;
   trendSeries: TrendSeriesPoint[];
   subroleClusters: SubroleCluster[];
