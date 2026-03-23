@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 
 import type { CareerCard } from "@career-trends/core";
+import { Link } from "react-router-dom";
 
 import { EmptyState } from "./EmptyState";
 
@@ -91,38 +92,43 @@ export function TreemapBoard({ cards, query }: TreemapBoardProps) {
                   } as CSSProperties
                 }
               >
-                <div className="treemap-tile-head">
-                  <p className="treemap-family-name">
-                    {renderHighlightedName(card.careerFamilyName, query)}
+                <Link
+                  className="treemap-tile-link"
+                  to={`/career/${card.careerFamilyId}`}
+                >
+                  <div className="treemap-tile-head">
+                    <p className="treemap-family-name">
+                      {renderHighlightedName(card.careerFamilyName, query)}
+                    </p>
+                    <div className="treemap-badges">
+                      {query.trim() ? (
+                        <span className="search-match-badge">Search match</span>
+                      ) : null}
+                      {card.confidence === "low" ? (
+                        <span className="confidence-badge">Low confidence</span>
+                      ) : null}
+                    </div>
+                  </div>
+
+                  <p className="treemap-trend-change">
+                    {formatPercent(card.trendChangePct)}
                   </p>
-                  <div className="treemap-badges">
-                    {query.trim() ? (
-                      <span className="search-match-badge">Search match</span>
-                    ) : null}
-                    {card.confidence === "low" ? (
-                      <span className="confidence-badge">Low confidence</span>
-                    ) : null}
-                  </div>
-                </div>
 
-                <p className="treemap-trend-change">
-                  {formatPercent(card.trendChangePct)}
-                </p>
-
-                <dl className="treemap-metrics">
-                  <div>
-                    <dt>Jobs</dt>
-                    <dd>{card.dedupedJobCount}</dd>
-                  </div>
-                  <div>
-                    <dt>Salary</dt>
-                    <dd>{formatPercent(card.salaryChangePct)}</dd>
-                  </div>
-                  <div>
-                    <dt>Samples</dt>
-                    <dd>{card.sampleSize}</dd>
-                  </div>
-                </dl>
+                  <dl className="treemap-metrics">
+                    <div>
+                      <dt>Jobs</dt>
+                      <dd>{card.dedupedJobCount}</dd>
+                    </div>
+                    <div>
+                      <dt>Salary</dt>
+                      <dd>{formatPercent(card.salaryChangePct)}</dd>
+                    </div>
+                    <div>
+                      <dt>Samples</dt>
+                      <dd>{card.sampleSize}</dd>
+                    </div>
+                  </dl>
+                </Link>
               </article>
             );
           })}

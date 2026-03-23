@@ -404,4 +404,38 @@ describe("HomePage", () => {
     expect(lowConfidenceBadge.length).toBeGreaterThan(0);
     expect(screen.getByText("Backend Engineer")).toBeInTheDocument();
   });
+
+  it("exposes treemap tiles as accessible links to the matching detail route", async () => {
+    render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    );
+
+    const board = await screen.findByRole("region", { name: /career market board/i });
+    const aiEngineerLink = within(board).getByRole("link", { name: /ai engineer/i });
+
+    expect(aiEngineerLink).toHaveAttribute("href", "/career/ai-engineer");
+  });
+
+  it("exposes ranking items as accessible links to the matching detail route", async () => {
+    render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    );
+
+    const gainersPanel = await screen.findByRole("heading", {
+      name: /top 5 gainers/i,
+    });
+    const gainersSection = gainersPanel.closest("section");
+
+    expect(gainersSection).not.toBeNull();
+
+    const aiEngineerLink = within(gainersSection as HTMLElement).getByRole("link", {
+      name: /ai engineer/i,
+    });
+
+    expect(aiEngineerLink).toHaveAttribute("href", "/career/ai-engineer");
+  });
 });
