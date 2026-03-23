@@ -134,6 +134,23 @@ export function CareerDetailPage() {
         </div>
 
         <SkillChangesCard skillChanges={career.skillChanges} />
+
+        <aside className="detail-panel detail-methodology-panel">
+          <div className="detail-panel-header">
+            <p className="placeholder-label">Methodology</p>
+            <h3 className="detail-panel-title">Inspect the scoring and source notes</h3>
+            <p className="detail-panel-copy">
+              See how trend index, salary handling, source categories, and V1
+              limitations are documented for this reference dataset.
+            </p>
+          </div>
+
+          <div className="route-links">
+            <Link className="route-link" to="/methodology">
+              View methodology
+            </Link>
+          </div>
+        </aside>
       </div>
 
       <TransitionPlaceholder

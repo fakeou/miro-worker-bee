@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 
+import { Link } from "react-router-dom";
+
 import { RankingsPanel } from "../components/RankingsPanel";
 import { SearchBox } from "../components/SearchBox";
 import { TimeRangeTabs } from "../components/TimeRangeTabs";
@@ -109,6 +111,22 @@ export function HomePage() {
               />
             </div>
           </div>
+
+          <aside className="page-alert methodology-callout">
+            <div className="methodology-callout-copy">
+              <p className="placeholder-label">Methodology</p>
+              <p className="detail-panel-copy">
+                Review metric definitions, source categories, update cadence,
+                and known limitations behind this market board.
+              </p>
+            </div>
+
+            <div className="route-links">
+              <Link className="route-link" to="/methodology">
+                View methodology
+              </Link>
+            </div>
+          </aside>
         </>
       ) : null}
 

@@ -1,29 +1,118 @@
 import "@testing-library/jest-dom/vitest";
-import { render, screen } from "@testing-library/react";
-import type {
-  HomepagePayload,
-  MethodologyPayload,
-  TimeWindow,
-} from "@career-trends/core";
+import { render, screen, within } from "@testing-library/react";
+import type { MethodologyPayload } from "@career-trends/core";
 import {
   MemoryRouter,
   RouterProvider,
   createMemoryRouter,
 } from "react-router-dom";
-import { describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { App } from "../App";
-import { loadHomepage, loadMethodology } from "../lib/loaders";
+import { loadMethodology } from "../lib/loaders";
+import { DataMethodologyPage } from "../pages/DataMethodologyPage";
 import { appRoutes } from "../router";
 
-const homepageLoader: (timeWindow: TimeWindow) => Promise<HomepagePayload> =
-  loadHomepage;
-const methodologyLoader: () => Promise<MethodologyPayload> = loadMethodology;
+vi.mock("../lib/loaders", async () => {
+  const actual = await vi.importActual<typeof import("../lib/loaders")>(
+    "../lib/loaders",
+  );
 
-void homepageLoader;
-void methodologyLoader;
+  return {
+    ...actual,
+    loadMethodology: vi.fn(),
+  };
+});
+
+const mockedLoadMethodology = vi.mocked(loadMethodology);
+
+const methodologyPayload: MethodologyPayload = {
+  updatedAt: "2026-03-19T12:10:00.000Z",
+  trendFormulaVersion: "v1-weighted-deltas",
+  weights: {
+    jobDeltaPct: 0.7,
+    salaryDeltaPct: 0.3,
+  },
+  confidenceRules: {
+    high: "sampleSize >= 3",
+    medium: "sampleSize === 2",
+    low: "sampleSize <= 1",
+  },
+  notes: [
+    "Each family is deduplicated within each time window before aggregation.",
+    "Job demand is normalized as postings-per-day for 7d, 30d, and 90d windows.",
+    "jobDeltaPct compares the current window against the average postings-per-day across the family's windows with postings.",
+    "salaryDeltaPct compares the current window median salary against the average median salary across the family's windows with salary data.",
+    "If the current window does not have enough salary data, salaryDeltaPct is treated as 0 for trend scoring and salaryChangePct is emitted as null.",
+    "trendChangePct matches trendIndex in V1 for a single deterministic score.",
+  ],
+};
+
+describe("DataMethodologyPage", () => {
+  beforeEach(() => {
+    mockedLoadMethodology.mockReset();
+    mockedLoadMethodology.mockResolvedValue(methodologyPayload);
+  });
+
+  it("renders metric definitions and known limitations from the async methodology payload", async () => {
+    render(
+      <MemoryRouter>
+        <DataMethodologyPage />
+      </MemoryRouter>,
+    );
+
+    expect(
+      await screen.findByRole("heading", {
+        name: /metric definitions/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        name: /known limitations/i,
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/sampleSize >= 3/i)).toBeInTheDocument();
+    expect(screen.getByText(/postings-per-day/i)).toBeInTheDocument();
+  });
+
+  it("shows source categories, update cadence, and machine-readable method links", async () => {
+    render(
+      <MemoryRouter>
+        <DataMethodologyPage />
+      </MemoryRouter>,
+    );
+
+    expect(
+      await screen.findByRole("heading", {
+        name: /source categories/i,
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/seed job posting fixtures/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        name: /update cadence/i,
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/pnpm build:data/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", {
+        name: /methodology json/i,
+      }),
+    ).toHaveAttribute("href", "/data/methodology.json");
+    expect(
+      screen.getByRole("link", {
+        name: /career detail data/i,
+      }),
+    ).toHaveAttribute("href", "/data/careers.json");
+  });
+});
 
 describe("app shell routing", () => {
+  beforeEach(() => {
+    mockedLoadMethodology.mockReset();
+    mockedLoadMethodology.mockResolvedValue(methodologyPayload);
+  });
+
   it("renders the app shell with a methodology entry point", () => {
     render(
       <MemoryRouter>
@@ -32,14 +121,18 @@ describe("app shell routing", () => {
     );
 
     expect(screen.getByText(/career trends/i)).toBeInTheDocument();
+
+    const nav = screen.getByRole("navigation", {
+      name: /primary/i,
+    });
     expect(
-      screen.getByRole("link", {
+      within(nav).getByRole("link", {
         name: /methodology/i,
       }),
     ).toBeInTheDocument();
   });
 
-  it("renders the methodology placeholder route", async () => {
+  it("renders the methodology route inside the app shell", async () => {
     const router = createMemoryRouter(appRoutes, {
       initialEntries: ["/methodology"],
     });
@@ -49,6 +142,11 @@ describe("app shell routing", () => {
     expect(
       await screen.findByRole("heading", {
         name: /data methodology/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        name: /metric definitions/i,
       }),
     ).toBeInTheDocument();
   });
