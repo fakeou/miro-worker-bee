@@ -29,6 +29,7 @@ export function HomePage() {
     let isActive = true;
 
     setStatus("loading");
+    setPayload(null);
 
     void loadHomepage(timeWindow)
       .then((nextPayload) => {
@@ -44,6 +45,7 @@ export function HomePage() {
           return;
         }
 
+        setPayload(null);
         setStatus("error");
       });
 

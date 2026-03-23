@@ -6,6 +6,18 @@ import { describe, expect, it, vi } from "vitest";
 
 import { HomePage } from "../pages/HomePage";
 
+function createDeferred<T>() {
+  let resolve!: (value: T) => void;
+  let reject!: (reason?: unknown) => void;
+
+  const promise = new Promise<T>((nextResolve, nextReject) => {
+    resolve = nextResolve;
+    reject = nextReject;
+  });
+
+  return { promise, resolve, reject };
+}
+
 const homepagePayloads: Record<TimeWindow, HomepagePayload> = {
   "30d": {
     timeWindow: "30d",
@@ -361,6 +373,54 @@ describe("HomePage", () => {
     expect((await screen.findAllByText("88.0%")).length).toBeGreaterThan(0);
     expect(screen.getByText("4.8%")).toBeInTheDocument();
     expect(loadHomepageMock).toHaveBeenCalledWith("7d");
+  });
+
+  it("clears the previous payload and shows loading while the next time window is still pending", async () => {
+    const pending7dRequest = createDeferred<HomepagePayload>();
+
+    loadHomepageMock.mockImplementationOnce(async () => homepagePayloads["30d"]);
+    loadHomepageMock.mockImplementationOnce(() => pending7dRequest.promise);
+
+    render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    );
+
+    expect((await screen.findAllByText("42.4%")).length).toBeGreaterThan(0);
+
+    fireEvent.click(screen.getByRole("tab", { name: "7D" }));
+
+    expect(screen.getByRole("status")).toHaveTextContent(/loading homepage data/i);
+    expect(screen.queryAllByText("42.4%")).toHaveLength(0);
+    expect(screen.queryByText(/window 30d/i)).not.toBeInTheDocument();
+
+    pending7dRequest.resolve(homepagePayloads["7d"]);
+
+    expect((await screen.findAllByText("88.0%")).length).toBeGreaterThan(0);
+  });
+
+  it("does not keep rendering the previous payload when the next time window request fails", async () => {
+    loadHomepageMock.mockImplementationOnce(async () => homepagePayloads["30d"]);
+    loadHomepageMock.mockImplementationOnce(async () => {
+      throw new Error("7d failed");
+    });
+
+    render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    );
+
+    expect((await screen.findAllByText("42.4%")).length).toBeGreaterThan(0);
+
+    fireEvent.click(screen.getByRole("tab", { name: "7D" }));
+
+    expect(await screen.findByRole("alert")).toHaveTextContent(
+      /homepage data could not be loaded/i,
+    );
+    expect(screen.queryAllByText("42.4%")).toHaveLength(0);
+    expect(screen.queryByText(/window 30d/i)).not.toBeInTheDocument();
   });
 
   it("filters to matching families on search and highlights the matching tile", async () => {
