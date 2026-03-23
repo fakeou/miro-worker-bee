@@ -1,5 +1,10 @@
 import "@testing-library/jest-dom/vitest";
 import { render, screen } from "@testing-library/react";
+import type {
+  HomepagePayload,
+  MethodologyPayload,
+  TimeWindow,
+} from "@career-trends/core";
 import {
   MemoryRouter,
   RouterProvider,
@@ -8,7 +13,15 @@ import {
 import { describe, expect, it } from "vitest";
 
 import { App } from "../App";
+import { loadHomepage, loadMethodology } from "../lib/loaders";
 import { appRoutes } from "../router";
+
+const homepageLoader: (timeWindow: TimeWindow) => Promise<HomepagePayload> =
+  loadHomepage;
+const methodologyLoader: () => Promise<MethodologyPayload> = loadMethodology;
+
+void homepageLoader;
+void methodologyLoader;
 
 describe("app shell routing", () => {
   it("renders the app shell with a methodology entry point", () => {

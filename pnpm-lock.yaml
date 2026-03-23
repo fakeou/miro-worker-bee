@@ -44,6 +44,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@career-trends/core':
+        specifier: workspace:*
+        version: link:../../packages/core
       react:
         specifier: ^19.1.0
         version: 19.2.4
