@@ -4,6 +4,44 @@ import { Link } from "react-router-dom";
 
 import { type MethodologyPayload, loadMethodology } from "../lib/loaders";
 
+function findNoteByKeywords(
+  notes: string[],
+  keywords: string[],
+  fallback: string,
+) {
+  const match = notes.find((note) => {
+    const normalizedNote = note.toLowerCase();
+    return keywords.every((keyword) => normalizedNote.includes(keyword));
+  });
+
+  return match ?? fallback;
+}
+
+function extractMethodologyNotes(notes: string[]) {
+  return {
+    dedupedJobCount: findNoteByKeywords(
+      notes,
+      ["deduplicated", "aggregation"],
+      "Each family is deduplicated within each time window before aggregation.",
+    ),
+    jobDemandNormalization: findNoteByKeywords(
+      notes,
+      ["postings-per-day"],
+      "Job demand is normalized as postings-per-day for 7d, 30d, and 90d windows.",
+    ),
+    salaryFallback: findNoteByKeywords(
+      notes,
+      ["salarychangepct", "emitted as null"],
+      "If the current window does not have enough salary data, salaryDeltaPct is treated as 0 for trend scoring and salaryChangePct is emitted as null.",
+    ),
+    singleScore: findNoteByKeywords(
+      notes,
+      ["trendchangepct", "trendindex"],
+      "trendChangePct matches trendIndex in V1 for a single deterministic score.",
+    ),
+  };
+}
+
 function formatUpdatedAt(value: string) {
   return new Intl.DateTimeFormat("en-US", {
     month: "short",
@@ -13,6 +51,8 @@ function formatUpdatedAt(value: string) {
 }
 
 function buildMetricDefinitions(payload: MethodologyPayload) {
+  const notes = extractMethodologyNotes(payload.notes);
+
   return [
     {
       term: "Trend index",
@@ -20,11 +60,11 @@ function buildMetricDefinitions(payload: MethodologyPayload) {
     },
     {
       term: "Deduplicated job count",
-      description: payload.notes[0],
+      description: notes.dedupedJobCount,
     },
     {
       term: "Job demand normalization",
-      description: payload.notes[1],
+      description: notes.jobDemandNormalization,
     },
     {
       term: "Confidence labels",
@@ -34,10 +74,12 @@ function buildMetricDefinitions(payload: MethodologyPayload) {
 }
 
 function buildKnownLimitations(payload: MethodologyPayload) {
+  const notes = extractMethodologyNotes(payload.notes);
+
   return [
     "V1 uses deterministic, checked-in reference fixtures rather than live market ingestion.",
-    payload.notes[4],
-    payload.notes[5],
+    notes.salaryFallback,
+    notes.singleScore,
     "Deduplicated counts compare seeded career families inside fixed windows, so they are directional references rather than full market totals.",
   ];
 }

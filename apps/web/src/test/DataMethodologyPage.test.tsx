@@ -13,6 +13,18 @@ import { loadMethodology } from "../lib/loaders";
 import { DataMethodologyPage } from "../pages/DataMethodologyPage";
 import { appRoutes } from "../router";
 
+function createDeferred<T>() {
+  let resolve!: (value: T) => void;
+  let reject!: (reason?: unknown) => void;
+
+  const promise = new Promise<T>((nextResolve, nextReject) => {
+    resolve = nextResolve;
+    reject = nextReject;
+  });
+
+  return { promise, resolve, reject };
+}
+
 vi.mock("../lib/loaders", async () => {
   const actual = await vi.importActual<typeof import("../lib/loaders")>(
     "../lib/loaders",
@@ -52,6 +64,49 @@ describe("DataMethodologyPage", () => {
   beforeEach(() => {
     mockedLoadMethodology.mockReset();
     mockedLoadMethodology.mockResolvedValue(methodologyPayload);
+  });
+
+  it("shows a loading state before the methodology payload resolves", () => {
+    const deferred = createDeferred<MethodologyPayload>();
+    mockedLoadMethodology.mockReturnValueOnce(deferred.promise);
+
+    render(
+      <MemoryRouter>
+        <DataMethodologyPage />
+      </MemoryRouter>,
+    );
+
+    expect(
+      screen.getByRole("heading", {
+        name: /loading methodology/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("status", {
+        name: "",
+      }),
+    ).toHaveTextContent(/loading methodology/i);
+  });
+
+  it("shows an error state when the methodology loader fails", async () => {
+    mockedLoadMethodology.mockRejectedValueOnce(new Error("network failure"));
+
+    render(
+      <MemoryRouter>
+        <DataMethodologyPage />
+      </MemoryRouter>,
+    );
+
+    expect(
+      await screen.findByRole("alert", {
+        name: "",
+      }),
+    ).toHaveTextContent(/methodology data could not be loaded/i);
+    expect(
+      screen.getByRole("link", {
+        name: /return to overview/i,
+      }),
+    ).toHaveAttribute("href", "/");
   });
 
   it("renders metric definitions and known limitations from the async methodology payload", async () => {
@@ -109,6 +164,57 @@ describe("DataMethodologyPage", () => {
         name: /repository readme/i,
       }),
     ).toHaveAttribute("href", "/repository-readme.md");
+  });
+
+  it("maps note-driven explanations by meaning instead of relying on note order", async () => {
+    mockedLoadMethodology.mockResolvedValueOnce({
+      ...methodologyPayload,
+      notes: [
+        methodologyPayload.notes[5],
+        methodologyPayload.notes[3],
+        methodologyPayload.notes[1],
+        methodologyPayload.notes[4],
+        methodologyPayload.notes[0],
+        methodologyPayload.notes[2],
+      ],
+    });
+
+    render(
+      <MemoryRouter>
+        <DataMethodologyPage />
+      </MemoryRouter>,
+    );
+
+    await screen.findByRole("heading", {
+      name: /metric definitions/i,
+    });
+
+    const dedupedJobCountCard = screen
+      .getByText(/deduplicated job count/i)
+      .closest(".methodology-definition-card");
+    expect(dedupedJobCountCard).not.toBeNull();
+    expect(
+      within(dedupedJobCountCard as HTMLElement).getByText(
+        /deduplicated within each time window before aggregation/i,
+      ),
+    ).toBeInTheDocument();
+
+    const jobDemandNormalizationCard = screen
+      .getByText(/job demand normalization/i)
+      .closest(".methodology-definition-card");
+    expect(jobDemandNormalizationCard).not.toBeNull();
+    expect(
+      within(jobDemandNormalizationCard as HTMLElement).getByText(
+        /job demand is normalized as postings-per-day/i,
+      ),
+    ).toBeInTheDocument();
+
+    expect(
+      screen.getByText(/salarychangepct is emitted as null/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/trendchangepct matches trendindex/i),
+    ).toBeInTheDocument();
   });
 });
 
