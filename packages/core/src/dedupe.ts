@@ -3,7 +3,6 @@ import type { RawJobPosting } from "./types";
 const toSignature = (job: RawJobPosting): string =>
   [
     job.familyId,
-    job.window,
     job.title,
     job.company,
     job.city,

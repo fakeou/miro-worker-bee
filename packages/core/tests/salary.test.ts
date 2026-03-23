@@ -39,4 +39,15 @@ describe("medianSalary", () => {
     expect(medianSalary(jobsWithMissingSalary)).toBe(120000);
     expect(medianSalary([makeJob("job-4", null, null)])).toBeNull();
   });
+
+  it("returns the right-middle midpoint for an even number of salaries", () => {
+    const jobs = [
+      makeJob("job-1", 100000, 120000),
+      makeJob("job-2", 120000, 140000),
+      makeJob("job-3", 140000, 160000),
+      makeJob("job-4", 160000, 180000),
+    ];
+
+    expect(medianSalary(jobs)).toBe(150000);
+  });
 });

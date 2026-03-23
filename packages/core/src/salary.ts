@@ -16,10 +16,5 @@ export const medianSalary = (jobs: RawJobPosting[]): number | null => {
   }
 
   const middle = Math.floor(midpoints.length / 2);
-
-  if (midpoints.length % 2 === 1) {
-    return midpoints[middle];
-  }
-
-  return (midpoints[middle - 1] + midpoints[middle]) / 2;
+  return midpoints[middle];
 };

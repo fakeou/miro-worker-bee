@@ -45,4 +45,17 @@ describe("dedupeJobs", () => {
 
     expect(dedupeJobs(jobs)).toEqual(jobs);
   });
+
+  it("merges postings when only the window differs", () => {
+    const jobs: RawJobPosting[] = [
+      baseJob,
+      {
+        ...baseJob,
+        id: "job-2",
+        window: "7d",
+      },
+    ];
+
+    expect(dedupeJobs(jobs)).toEqual([baseJob]);
+  });
 });
