@@ -20,6 +20,18 @@ vi.mock("../lib/loaders", async () => {
 
 const mockedLoadCareers = vi.mocked(loadCareers);
 
+function createDeferred<T>() {
+  let resolve!: (value: T) => void;
+  let reject!: (reason?: unknown) => void;
+
+  const promise = new Promise<T>((nextResolve, nextReject) => {
+    resolve = nextResolve;
+    reject = nextReject;
+  });
+
+  return { promise, resolve, reject };
+}
+
 const careersPayload: CareersPayload = {
   updatedAt: "2026-03-19T12:10:00.000Z",
   careers: [
@@ -85,6 +97,91 @@ describe("CareerDetailPage", () => {
   beforeEach(() => {
     mockedLoadCareers.mockReset();
     mockedLoadCareers.mockResolvedValue(careersPayload);
+  });
+
+  it("shows a loading state on first render before the career payload resolves", () => {
+    const deferred = createDeferred<CareersPayload>();
+    mockedLoadCareers.mockReturnValueOnce(deferred.promise);
+
+    const router = createMemoryRouter(appRoutes, {
+      initialEntries: ["/career/product-manager"],
+    });
+
+    render(<RouterProvider router={router} />);
+
+    expect(
+      screen.getByRole("status", {
+        name: "",
+      }),
+    ).toHaveTextContent(/loading career detail/i);
+    expect(
+      screen.queryByRole("heading", {
+        name: "Product Manager",
+      }),
+    ).not.toBeInTheDocument();
+  });
+
+  it("shows only the error alert when the career loader fails", async () => {
+    mockedLoadCareers.mockRejectedValueOnce(new Error("network failure"));
+
+    const router = createMemoryRouter(appRoutes, {
+      initialEntries: ["/career/product-manager"],
+    });
+
+    render(<RouterProvider router={router} />);
+
+    expect(
+      await screen.findByRole("alert", {
+        name: "",
+      }),
+    ).toHaveTextContent(/career detail data could not be loaded/i);
+    expect(
+      screen.queryByRole("heading", {
+        name: "Product Manager",
+      }),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole("region", {
+        name: /trend chart/i,
+      }),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole("button", {
+        name: /upload resume \(coming later\)/i,
+      }),
+    ).not.toBeInTheDocument();
+  });
+
+  it("shows the not-found branch when the route career id is missing from the payload", async () => {
+    mockedLoadCareers.mockResolvedValueOnce({
+      ...careersPayload,
+      careers: [],
+    });
+
+    const router = createMemoryRouter(appRoutes, {
+      initialEntries: ["/career/unknown-career"],
+    });
+
+    render(<RouterProvider router={router} />);
+
+    expect(
+      await screen.findByRole("heading", {
+        name: /career family not found/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/does not match the generated detail payload/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByRole("region", {
+        name: /trend chart/i,
+      }),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole("button", {
+        name: /upload resume \(coming later\)/i,
+      }),
+    ).not.toBeInTheDocument();
   });
 
   it("renders the market metrics, trend chart, and transition placeholder for a routed career id", async () => {
