@@ -104,6 +104,11 @@ describe("DataMethodologyPage", () => {
         name: /career detail data/i,
       }),
     ).toHaveAttribute("href", "/data/careers.json");
+    expect(
+      screen.getByRole("link", {
+        name: /repository readme/i,
+      }),
+    ).toHaveAttribute("href", "/repository-readme.md");
   });
 });
 

@@ -208,6 +208,9 @@ export function DataMethodologyPage() {
           </p>
 
           <div className="route-links">
+            <a className="route-link" href="/repository-readme.md">
+              Repository README
+            </a>
             <a className="route-link" href="/data/methodology.json">
               Methodology JSON
             </a>
