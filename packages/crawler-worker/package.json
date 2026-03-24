@@ -1,0 +1,13 @@
+{
+  "name": "@career-trends/crawler-worker",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run ../../packages/crawler-worker/tests"
+  },
+  "dependencies": {
+    "@career-trends/ingestion": "workspace:*"
+  }
+}

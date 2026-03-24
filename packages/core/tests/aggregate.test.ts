@@ -124,6 +124,18 @@ describe("buildCareerDetailPayload", () => {
           careerFamilyName: "Mobile Engineer",
         },
       ],
+      opinionSignals: {
+        summaryWindow: "30d",
+        sampleSize: 0,
+        sentimentLabel: "insufficient",
+        topThemes: [],
+        keySignals: [],
+      },
+      agentInsights: {
+        summaryWindow: "30d",
+        riskFlags: [],
+        transitionHints: [],
+      },
     });
 
     expect(result.trendSeries).toHaveLength(3);
@@ -132,6 +144,12 @@ describe("buildCareerDetailPayload", () => {
       "30d",
       "90d",
     ]);
+    expect(result.opinionSignals.evidenceNote).toMatch(/insufficient|limited/i);
+    expect(result.agentInsights.marketSummary).toMatch(/market/i);
+    expect(result.agentInsights.opinionSummary).toMatch(/insufficient|limited/i);
+    expect(result.agentInsights.confidenceExplanation).toMatch(
+      /confidence|sample/i,
+    );
     expect(result.subroleClusters).toEqual([
       { name: "Frontend Engineer", jobCount: 1 },
       { name: "Senior Frontend Engineer", jobCount: 1 },

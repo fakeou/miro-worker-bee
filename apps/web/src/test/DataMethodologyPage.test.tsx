@@ -57,6 +57,10 @@ const methodologyPayload: MethodologyPayload = {
     "salaryDeltaPct compares the current window median salary against the average median salary across the family's windows with salary data.",
     "If the current window does not have enough salary data, salaryDeltaPct is treated as 0 for trend scoring and salaryChangePct is emitted as null.",
     "trendChangePct matches trendIndex in V1 for a single deterministic score.",
+    "Imported source categories currently include Boss-style job records plus Xiaohongshu-style opinion posts and comments.",
+    "A fixed snapshot date of 2026-03-23T00:00:00.000Z is used to assign deterministic 7d, 30d, and 90d windows.",
+    "Opinion signals remain detail-only context and do not change homepage trend ranking in V1.",
+    "Agent insights are generated offline as deterministic structured summaries rather than live model calls.",
   ],
 };
 
@@ -142,23 +146,42 @@ describe("DataMethodologyPage", () => {
         name: /source categories/i,
       }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/seed job posting fixtures/i)).toBeInTheDocument();
+    expect(screen.getByText(/imported boss-style job records/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/imported xiaohongshu-style discussion posts and comments/i),
+    ).toBeInTheDocument();
     expect(
       screen.getByRole("heading", {
         name: /update cadence/i,
       }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/pnpm build:data/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/stored payloads refresh whenever the data service completes a sync/i),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/fixed snapshot date/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        name: /detail-only insight rules/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/deterministic structured summaries rather than live model calls/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getAllByText(
+        /detail-only context and do not change homepage trend ranking/i,
+      ).length,
+    ).toBeGreaterThan(0);
     expect(
       screen.getByRole("link", {
         name: /methodology json/i,
       }),
-    ).toHaveAttribute("href", "/data/methodology.json");
+    ).toHaveAttribute("href", "/api/methodology");
     expect(
       screen.getByRole("link", {
         name: /career detail data/i,
       }),
-    ).toHaveAttribute("href", "/data/careers.json");
+    ).toHaveAttribute("href", "/api/careers");
     expect(
       screen.getByRole("link", {
         name: /repository readme/i,
@@ -170,12 +193,16 @@ describe("DataMethodologyPage", () => {
     mockedLoadMethodology.mockResolvedValueOnce({
       ...methodologyPayload,
       notes: [
-        methodologyPayload.notes[5],
+        methodologyPayload.notes[9],
         methodologyPayload.notes[3],
         methodologyPayload.notes[1],
-        methodologyPayload.notes[4],
+        methodologyPayload.notes[7],
         methodologyPayload.notes[0],
+        methodologyPayload.notes[6],
+        methodologyPayload.notes[4],
+        methodologyPayload.notes[8],
         methodologyPayload.notes[2],
+        methodologyPayload.notes[5],
       ],
     });
 
@@ -214,6 +241,14 @@ describe("DataMethodologyPage", () => {
     ).toBeInTheDocument();
     expect(
       screen.getByText(/trendchangepct matches trendindex/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /boss-style job records plus xiaohongshu-style opinion posts and comments/i,
+      ),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/deterministic structured summaries rather than live model calls/i),
     ).toBeInTheDocument();
   });
 });

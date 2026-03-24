@@ -1,0 +1,2 @@
+# Run a one-shot crawl every day at 03:10 server time
+10 3 * * * cd /opt/miro-worker-bee && XHS_STORAGE_STATE_PATH=/opt/miro-worker-bee/secrets/xhs-storage.json XHS_KEYWORD=前端工程师 XHS_CAREER_SLUG=frontend-engineer /usr/bin/env pnpm crawl:worker >> /var/log/crawler-worker.log 2>&1

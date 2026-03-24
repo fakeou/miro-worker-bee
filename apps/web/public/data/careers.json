@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-03-19T12:10:00.000Z",
+  "updatedAt": "2026-03-20T09:00:00.000Z",
   "careers": [
     {
       "careerFamilyId": "frontend-engineer",
       "careerFamilyName": "Frontend Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
-      "confidence": "medium",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
+      "confidence": "high",
       "summary": {
-        "trendChangePct": -24.33,
-        "trendIndex": -24.33,
-        "dedupedJobCount": 2,
-        "salaryChangePct": 3.76,
-        "sampleSize": 2,
-        "confidence": "medium"
+        "trendChangePct": -28.7,
+        "trendIndex": -28.7,
+        "dedupedJobCount": 3,
+        "salaryChangePct": -38.72,
+        "sampleSize": 3,
+        "confidence": "high"
       },
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": 24.33,
-          "dedupedJobCount": 1,
-          "salaryChangePct": -3.76
+          "trendIndex": 87.01,
+          "dedupedJobCount": 2,
+          "salaryChangePct": 19.36
         },
         {
           "label": "30d",
-          "trendIndex": -24.33,
-          "dedupedJobCount": 2,
-          "salaryChangePct": 3.76
+          "trendIndex": -28.7,
+          "dedupedJobCount": 3,
+          "salaryChangePct": -38.72
         },
         {
           "label": "90d",
-          "trendIndex": 0,
-          "dedupedJobCount": 0,
-          "salaryChangePct": null
+          "trendIndex": -58.31,
+          "dedupedJobCount": 1,
+          "salaryChangePct": 19.36
         }
       ],
       "subroleClusters": [
         {
           "name": "Frontend Engineer",
-          "jobCount": 1
+          "jobCount": 2
         },
         {
           "name": "Senior Frontend Engineer",
@@ -62,12 +62,42 @@
           "careerFamilyId": "mobile-engineer",
           "careerFamilyName": "Mobile Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 9,
+        "sentimentLabel": "positive",
+        "topThemes": [
+          "frontend",
+          "interview",
+          "ai-pressure"
+        ],
+        "keySignals": [
+          "3.12某自研前端开发一面",
+          "3.13前端二面（HR+BOSS）",
+          "Frontend interviews feel better if your React fundamentals are solid This month I saw more frontend interview loops ask about React performance, design systems, and AI-assisted coding"
+        ],
+        "evidenceNote": "Based on 9 imported Xiaohongshu-style posts and comments mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Frontend Engineer shows softening market momentum with 3 deduplicated jobs, a -28.7% trend shift, and available salary movement at -38.7%.",
+        "opinionSummary": "Discussion is mostly positive around frontend, interview, and ai-pressure, with repeated signals around 3.12某自研前端开发一面, 3.13前端二面（HR+BOSS）, and Frontend interviews feel better if your React fundamentals are solid This month I saw more frontend interview loops ask about React performance, design systems, and AI-assisted coding. Comments skew cautious in the current window.",
+        "riskFlags": [
+          "Opinion activity is elevated while market momentum is weak.",
+          "Comment sentiment points to elevated transition urgency."
+        ],
+        "transitionHints": [
+          "Backend Engineer looks adjacent because nearby planning and coordination work can carry over from the current market context.",
+          "Full Stack Engineer looks adjacent because nearby planning and coordination work can carry over from the current market context."
+        ],
+        "confidenceExplanation": "Confidence is high because market evidence is high-confidence with 3 samples and opinion evidence includes 9 normalized records."
+      }
     },
     {
       "careerFamilyId": "backend-engineer",
       "careerFamilyName": "Backend Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -121,12 +151,31 @@
           "careerFamilyId": "mobile-engineer",
           "careerFamilyName": "Mobile Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Backend Engineer right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Backend Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "fullstack-engineer",
       "careerFamilyName": "Full Stack Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -188,12 +237,31 @@
           "careerFamilyId": "mobile-engineer",
           "careerFamilyName": "Mobile Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Full Stack Engineer right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Full Stack Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "mobile-engineer",
       "careerFamilyName": "Mobile Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -255,12 +323,31 @@
           "careerFamilyId": "fullstack-engineer",
           "careerFamilyName": "Full Stack Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Mobile Engineer right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Mobile Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "data-engineer",
       "careerFamilyName": "Data Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -314,12 +401,31 @@
           "careerFamilyId": "fullstack-engineer",
           "careerFamilyName": "Full Stack Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Data Engineer right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Data Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "devops-engineer",
       "careerFamilyName": "DevOps Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -373,12 +479,31 @@
           "careerFamilyId": "fullstack-engineer",
           "careerFamilyName": "Full Stack Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for DevOps Engineer right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for DevOps Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "security-engineer",
       "careerFamilyName": "Security Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -440,12 +565,31 @@
           "careerFamilyId": "fullstack-engineer",
           "careerFamilyName": "Full Stack Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Security Engineer right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Security Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "test-engineer",
       "careerFamilyName": "Test Engineer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -507,42 +651,65 @@
           "careerFamilyId": "fullstack-engineer",
           "careerFamilyName": "Full Stack Engineer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Test Engineer right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Test Engineer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "product-manager",
       "careerFamilyName": "Product Manager",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
-      "confidence": "low",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
+      "confidence": "medium",
       "summary": {
-        "trendChangePct": -31.54,
-        "trendIndex": -31.54,
-        "dedupedJobCount": 1,
-        "salaryChangePct": 3.61,
-        "sampleSize": 1,
-        "confidence": "low"
+        "trendChangePct": -1.41,
+        "trendIndex": -1.41,
+        "dedupedJobCount": 2,
+        "salaryChangePct": 27.27,
+        "sampleSize": 2,
+        "confidence": "medium"
       },
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": 88,
+          "trendIndex": 43.09,
           "dedupedJobCount": 1,
-          "salaryChangePct": -7.22
+          "salaryChangePct": -54.55
         },
         {
           "label": "30d",
-          "trendIndex": -31.54,
-          "dedupedJobCount": 1,
-          "salaryChangePct": 3.61
+          "trendIndex": -1.41,
+          "dedupedJobCount": 2,
+          "salaryChangePct": 27.27
         },
         {
           "label": "90d",
-          "trendIndex": -56.46,
-          "dedupedJobCount": 1,
-          "salaryChangePct": 3.61
+          "trendIndex": -41.68,
+          "dedupedJobCount": 2,
+          "salaryChangePct": 27.27
         }
       ],
       "subroleClusters": [
+        {
+          "name": "Product Manager",
+          "jobCount": 1
+        },
         {
           "name": "Senior Product Manager",
           "jobCount": 1
@@ -558,12 +725,41 @@
           "careerFamilyId": "product-operations",
           "careerFamilyName": "Product Operations"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 3,
+        "sentimentLabel": "mixed",
+        "topThemes": [
+          "roadmap",
+          "metrics",
+          "product"
+        ],
+        "keySignals": [
+          "PM openings feel fewer, but the bar is clearly higher More PM interviews now focus on roadmap trade-offs, metrics ownership, and cross-functional delivery",
+          "Product manager roadmap pressure is real More product teams are asking PMs to defend roadmap choices with metrics, stakeholder alignment, and delivery trade-offs",
+          "The role still attracts people, but higher expectations and execution pressure are obvious."
+        ],
+        "evidenceNote": "Based on 3 imported Xiaohongshu-style posts and comments mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Product Manager shows softening market momentum with 2 deduplicated jobs, a -1.4% trend shift, and available salary movement at +27.3%.",
+        "opinionSummary": "Discussion is mixed around roadmap, product, and metrics, with repeated signals around PM openings feel fewer, but the bar is clearly higher More PM interviews now focus on roadmap trade-offs, metrics ownership, and cross-functional delivery, Product manager roadmap pressure is real More product teams are asking PMs to defend roadmap choices with metrics, stakeholder alignment, and delivery trade-offs, and The role still attracts people, but higher expectations and execution pressure are obvious..",
+        "riskFlags": [
+          "Low market sample size.",
+          "Opinion activity is elevated while market momentum is weak."
+        ],
+        "transitionHints": [
+          "Product Operations looks adjacent because nearby planning and coordination work can carry over from the current market context."
+        ],
+        "confidenceExplanation": "Confidence is medium because market evidence is medium-confidence with 2 samples and opinion evidence includes 3 normalized records."
+      }
     },
     {
       "careerFamilyId": "product-operations",
       "careerFamilyName": "Product Operations",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -609,12 +805,31 @@
           "careerFamilyId": "product-manager",
           "careerFamilyName": "Product Manager"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Product Operations right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Product Operations right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "project-manager",
       "careerFamilyName": "Project Manager",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -668,12 +883,31 @@
           "careerFamilyId": "recruiter",
           "careerFamilyName": "Recruiter"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Project Manager right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Project Manager right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "business-operations",
       "careerFamilyName": "Business Operations",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -727,12 +961,31 @@
           "careerFamilyId": "recruiter",
           "careerFamilyName": "Recruiter"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Business Operations right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Business Operations right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "hr",
       "careerFamilyName": "Human Resources",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -786,12 +1039,31 @@
           "careerFamilyId": "recruiter",
           "careerFamilyName": "Recruiter"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Human Resources right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Human Resources right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "recruiter",
       "careerFamilyName": "Recruiter",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -845,12 +1117,31 @@
           "careerFamilyId": "hr",
           "careerFamilyName": "Human Resources"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Recruiter right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Recruiter right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "finance-operations",
       "careerFamilyName": "Finance Operations",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -904,12 +1195,31 @@
           "careerFamilyId": "hr",
           "careerFamilyName": "Human Resources"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Finance Operations right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Finance Operations right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "sales-manager",
       "careerFamilyName": "Sales Manager",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 35,
@@ -963,12 +1273,31 @@
           "careerFamilyId": "content-marketer",
           "careerFamilyName": "Content Marketer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Sales Manager right now: 1 deduplicated job, a +35.0% trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Sales Manager right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "account-executive",
       "careerFamilyName": "Account Executive",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -1022,12 +1351,31 @@
           "careerFamilyId": "content-marketer",
           "careerFamilyName": "Content Marketer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Account Executive right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Account Executive right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "sales-development",
       "careerFamilyName": "Sales Development",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -1089,39 +1437,58 @@
           "careerFamilyId": "content-marketer",
           "careerFamilyName": "Content Marketer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Sales Development right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Sales Development right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "customer-success",
       "careerFamilyName": "Customer Success",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
-        "trendChangePct": -33.99,
-        "trendIndex": -33.99,
+        "trendChangePct": -42.22,
+        "trendIndex": -42.22,
         "dedupedJobCount": 1,
-        "salaryChangePct": -4.55,
+        "salaryChangePct": -25,
         "sampleSize": 1,
         "confidence": "low"
       },
       "trendSeries": [
         {
           "label": "7d",
-          "trendIndex": 92.9,
+          "trendIndex": 76.91,
           "dedupedJobCount": 1,
-          "salaryChangePct": 9.09
+          "salaryChangePct": -14.29
         },
         {
           "label": "30d",
-          "trendIndex": -33.99,
+          "trendIndex": -42.22,
           "dedupedJobCount": 1,
-          "salaryChangePct": -4.55
+          "salaryChangePct": -25
         },
         {
           "label": "90d",
-          "trendIndex": -58.91,
-          "dedupedJobCount": 1,
-          "salaryChangePct": -4.55
+          "trendIndex": -34.69,
+          "dedupedJobCount": 2,
+          "salaryChangePct": 39.29
         }
       ],
       "subroleClusters": [
@@ -1140,12 +1507,39 @@
           "careerFamilyId": "support-specialist",
           "careerFamilyName": "Support Specialist"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 3,
+        "sentimentLabel": "cautious",
+        "topThemes": [
+          "churn-risk",
+          "customer-success",
+          "renewals"
+        ],
+        "keySignals": [
+          "Customer success is hiring, but renewal stress is heavier Customer success openings exist, though most teams want people who can handle renewals, churn risk, onboarding, and tough escalations",
+          "Customer success teams want people who can manage churn risk Customer success still looks stable, but onboarding, renewal pressure, and tough escalations come up in almost every conversation",
+          "It feels stable but not easy."
+        ],
+        "evidenceNote": "Based on 3 imported Xiaohongshu-style posts and comments mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Customer Success right now: 1 deduplicated job, a -42.2% trend signal, and available salary movement at -25.0%.",
+        "opinionSummary": "Discussion is mostly cautious around customer-success, renewals, and churn-risk, with repeated signals around Customer success is hiring, but renewal stress is heavier Customer success openings exist, though most teams want people who can handle renewals, churn risk, onboarding, and tough escalations, Customer success teams want people who can manage churn risk Customer success still looks stable, but onboarding, renewal pressure, and tough escalations come up in almost every conversation, and It feels stable but not easy..",
+        "riskFlags": [
+          "Low market sample size.",
+          "Opinion activity is elevated while market momentum is weak."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 3 normalized records."
+      }
     },
     {
       "careerFamilyId": "support-specialist",
       "careerFamilyName": "Support Specialist",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -1199,12 +1593,31 @@
           "careerFamilyId": "customer-success",
           "careerFamilyName": "Customer Success"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Support Specialist right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Support Specialist right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "ux-designer",
       "careerFamilyName": "UX Designer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -1250,12 +1663,31 @@
           "careerFamilyId": "visual-designer",
           "careerFamilyName": "Visual Designer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for UX Designer right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for UX Designer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "visual-designer",
       "careerFamilyName": "Visual Designer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -1301,12 +1733,31 @@
           "careerFamilyId": "ux-designer",
           "careerFamilyName": "UX Designer"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Visual Designer right now: 1 deduplicated job, a flat trend signal, and available salary movement at 0.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Visual Designer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "data-analyst",
       "careerFamilyName": "Data Analyst",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": -41.72,
@@ -1360,12 +1811,31 @@
           "careerFamilyId": "hr",
           "careerFamilyName": "Human Resources"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Data Analyst right now: 1 deduplicated job, a -41.7% trend signal, and available salary movement at +6.0%.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Data Analyst right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 1 sample and opinion evidence includes only 0 normalized records."
+      }
     },
     {
       "careerFamilyId": "content-marketer",
       "careerFamilyName": "Content Marketer",
-      "updatedAt": "2026-03-19T12:10:00.000Z",
+      "updatedAt": "2026-03-20T09:00:00.000Z",
       "confidence": "low",
       "summary": {
         "trendChangePct": 0,
@@ -1427,7 +1897,26 @@
           "careerFamilyId": "sales-development",
           "careerFamilyName": "Sales Development"
         }
-      ]
+      ],
+      "opinionSignals": {
+        "summaryWindow": "30d",
+        "sampleSize": 0,
+        "sentimentLabel": "insufficient",
+        "topThemes": [],
+        "keySignals": [],
+        "evidenceNote": "No imported Xiaohongshu-style evidence was mapped into the current 30d summary window."
+      },
+      "agentInsights": {
+        "summaryWindow": "30d",
+        "marketSummary": "Evidence is limited for Content Marketer right now: 0 deduplicated jobs, a flat trend signal, and no salary movement available.",
+        "opinionSummary": "There is insufficient evidence to make a strong claim from opinion activity for Content Marketer right now.",
+        "riskFlags": [
+          "Low market sample size.",
+          "Low opinion evidence."
+        ],
+        "transitionHints": [],
+        "confidenceExplanation": "Confidence is limited because market evidence is low-confidence with 0 samples and opinion evidence includes only 0 normalized records."
+      }
     }
   ]
 }

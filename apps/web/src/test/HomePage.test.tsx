@@ -333,9 +333,16 @@ const loadHomepageMock = vi.fn(
   async (timeWindow: TimeWindow) => homepagePayloads[timeWindow],
 );
 
-vi.mock("../lib/loaders", () => ({
-  loadHomepage: (timeWindow: TimeWindow) => loadHomepageMock(timeWindow),
-}));
+vi.mock("../lib/loaders", async () => {
+  const actual = await vi.importActual<typeof import("../lib/loaders")>(
+    "../lib/loaders",
+  );
+
+  return {
+    ...actual,
+    loadHomepage: (timeWindow: TimeWindow) => loadHomepageMock(timeWindow),
+  };
+});
 
 describe("HomePage", () => {
   it("renders top gainers, top losers, and treemap cards for the default 30d view", async () => {

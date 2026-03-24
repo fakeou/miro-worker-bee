@@ -6,8 +6,12 @@ import { RankingsPanel } from "../components/RankingsPanel";
 import { SearchBox } from "../components/SearchBox";
 import { TimeRangeTabs } from "../components/TimeRangeTabs";
 import { TreemapBoard } from "../components/TreemapBoard";
-import type { HomepagePayload, TimeWindow } from "../lib/loaders";
-import { loadHomepage } from "../lib/loaders";
+import {
+  DataNotReadyError,
+  type HomepagePayload,
+  type TimeWindow,
+  loadHomepage,
+} from "../lib/loaders";
 
 function matchesSearch(name: string, query: string) {
   return name.toLowerCase().includes(query.trim().toLowerCase());
@@ -25,7 +29,9 @@ export function HomePage() {
   const [timeWindow, setTimeWindow] = useState<TimeWindow>("30d");
   const [payload, setPayload] = useState<HomepagePayload | null>(null);
   const [query, setQuery] = useState("");
-  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [status, setStatus] = useState<
+    "loading" | "ready" | "initializing" | "error"
+  >("loading");
 
   useEffect(() => {
     let isActive = true;
@@ -42,12 +48,18 @@ export function HomePage() {
         setPayload(nextPayload);
         setStatus("ready");
       })
-      .catch(() => {
+      .catch((error: unknown) => {
         if (!isActive) {
           return;
         }
 
         setPayload(null);
+
+        if (error instanceof DataNotReadyError) {
+          setStatus("initializing");
+          return;
+        }
+
         setStatus("error");
       });
 
@@ -80,6 +92,12 @@ export function HomePage() {
       {status === "error" ? (
         <div className="page-alert" role="alert">
           Homepage data could not be loaded.
+        </div>
+      ) : null}
+
+      {status === "initializing" ? (
+        <div className="page-alert" role="status">
+          Initial data sync is still running. Open the homepage again in a bit.
         </div>
       ) : null}
 

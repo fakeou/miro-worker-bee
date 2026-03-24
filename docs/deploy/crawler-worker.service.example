@@ -1,0 +1,19 @@
+[Unit]
+Description=Career Trends Crawler Worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/miro-worker-bee
+Environment=NODE_ENV=production
+Environment=XHS_STORAGE_STATE_PATH=/opt/miro-worker-bee/secrets/xhs-storage.json
+Environment=XHS_KEYWORD=前端工程师
+Environment=XHS_CAREER_SLUG=frontend-engineer
+Environment=CRAWLER_INTERVAL_MINUTES=1440
+ExecStart=/usr/bin/env pnpm crawl:worker
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

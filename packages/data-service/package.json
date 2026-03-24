@@ -1,0 +1,16 @@
+{
+  "name": "@career-trends/data-service",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run ../../packages/data-service/tests"
+  },
+  "dependencies": {
+    "@career-trends/agent-analysis": "workspace:*",
+    "@career-trends/core": "workspace:*",
+    "@career-trends/ingestion": "workspace:*",
+    "@career-trends/llm-analysis": "workspace:*"
+  }
+}

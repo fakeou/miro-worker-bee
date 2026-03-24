@@ -6,6 +6,7 @@ import {
   TREND_WEIGHTS,
 } from "./trend";
 import type {
+  CareerAgentInsight,
   CareerCard,
   CareerDetailPayload,
   CareerFamily,
@@ -14,6 +15,7 @@ import type {
   ConfidenceLevel,
   HomepagePayload,
   MethodologyPayload,
+  OpinionSignalSnapshot,
   RawJobPosting,
   SkillChanges,
   SubroleCluster,
@@ -34,6 +36,29 @@ const EMPTY_SKILL_CHANGES: SkillChanges = {
   falling: [],
   fastestChanging: [],
 };
+
+const EMPTY_OPINION_SIGNALS: OpinionSignalSnapshot = {
+  summaryWindow: "30d",
+  sampleSize: 0,
+  sentimentLabel: "insufficient",
+  topThemes: [],
+  keySignals: [],
+  evidenceNote:
+    "Opinion evidence is insufficient in this reference dataset for the current summary window.",
+};
+
+const buildFallbackAgentInsights = (
+  family: CareerFamily,
+  metrics: WindowMetrics,
+): CareerAgentInsight => ({
+  summaryWindow: "30d",
+  marketSummary: `${family.name} market context is based on the generated ${metrics.sampleSize > 0 ? "market sample" : "reference baseline"} for the current summary window.`,
+  opinionSummary:
+    "Opinion evidence is limited in this reference dataset, so the detail page stays focused on market metrics.",
+  riskFlags: [],
+  transitionHints: [],
+  confidenceExplanation: `Market confidence is ${metrics.confidence} because the current summary window contains ${metrics.sampleSize} deduplicated posting${metrics.sampleSize === 1 ? "" : "s"}.`,
+});
 
 interface WindowMetrics {
   dedupedJobs: RawJobPosting[];
@@ -278,6 +303,11 @@ export const buildCareerDetailPayload = (
         careerFamilyId: candidate.id,
         careerFamilyName: candidate.name,
       })),
+    opinionSignals: EMPTY_OPINION_SIGNALS,
+    agentInsights: buildFallbackAgentInsights(
+      family,
+      metricsByWindow[summaryWindow],
+    ),
   };
 };
 

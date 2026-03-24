@@ -1,0 +1,12 @@
+{
+  "name": "@career-trends/agent-analysis",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run ../../packages/agent-analysis/tests"
+  },
+  "dependencies": {
+    "@career-trends/core": "workspace:*"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-03-19T12:10:00.000Z",
+  "updatedAt": "2026-03-20T09:00:00.000Z",
   "trendFormulaVersion": "v1-weighted-deltas",
   "weights": {
     "jobDeltaPct": 0.7,
@@ -16,6 +16,11 @@
     "jobDeltaPct compares the current window against the average postings-per-day across the family's windows with postings.",
     "salaryDeltaPct compares the current window median salary against the average median salary across the family's windows with salary data.",
     "If the current window does not have enough salary data, salaryDeltaPct is treated as 0 for trend scoring and salaryChangePct is emitted as null.",
-    "trendChangePct matches trendIndex in V1 for a single deterministic score."
+    "trendChangePct matches trendIndex in V1 for a single deterministic score.",
+    "Imported source categories currently include Boss-style job records plus Xiaohongshu-style opinion posts and comments.",
+    "A fixed snapshot date of 2026-03-23T00:00:00.000Z is used to assign deterministic 7d, 30d, and 90d windows.",
+    "Opinion signals remain detail-only context and do not change homepage trend ranking in V1.",
+    "Agent insights are generated offline as deterministic structured summaries rather than live model calls.",
+    "Opinion and insight sections share the 30d summary window and downgrade to insufficient evidence when sample size is too low."
   ]
 }

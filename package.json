@@ -6,7 +6,13 @@
     "build:data": "tsx scripts/build-reference-data.ts",
     "build": "pnpm build:data && pnpm -r build",
     "test": "vitest run",
-    "dev:web": "pnpm --filter @career-trends/web dev"
+    "sync:data": "tsx scripts/sync-data.ts",
+    "dev:api": "tsx scripts/run-data-service.ts",
+    "dev:web": "pnpm --filter @career-trends/web dev",
+    "dev:v1": "tsx scripts/start-v1.ts",
+    "login:xhs": "playwright codegen https://www.xiaohongshu.com --save-storage=./tmp/xhs-storage.json --browser=chromium --channel=chrome",
+    "crawl:xhs": "tsx scripts/crawl-xiaohongshu.ts",
+    "crawl:worker": "tsx scripts/run-crawler-worker.ts"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.6.3",
@@ -16,6 +22,7 @@
     "@types/react-dom": "^19.1.2",
     "@vitejs/plugin-react": "^4.3.4",
     "jsdom": "^26.1.0",
+    "playwright": "^1.51.1",
     "tsx": "^4.19.3",
     "typescript": "^5.8.3",
     "vite": "^6.2.5",

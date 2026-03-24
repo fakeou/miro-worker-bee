@@ -1,16 +1,16 @@
 {
   "timeWindow": "30d",
-  "updatedAt": "2026-03-19T12:10:00.000Z",
+  "updatedAt": "2026-03-20T09:00:00.000Z",
   "cards": [
     {
       "careerFamilyId": "frontend-engineer",
       "careerFamilyName": "Frontend Engineer",
-      "trendChangePct": -24.33,
-      "trendIndex": -24.33,
-      "dedupedJobCount": 2,
-      "salaryChangePct": 3.76,
-      "sampleSize": 2,
-      "confidence": "medium"
+      "trendChangePct": -28.7,
+      "trendIndex": -28.7,
+      "dedupedJobCount": 3,
+      "salaryChangePct": -38.72,
+      "sampleSize": 3,
+      "confidence": "high"
     },
     {
       "careerFamilyId": "backend-engineer",
@@ -85,12 +85,12 @@
     {
       "careerFamilyId": "product-manager",
       "careerFamilyName": "Product Manager",
-      "trendChangePct": -31.54,
-      "trendIndex": -31.54,
-      "dedupedJobCount": 1,
-      "salaryChangePct": 3.61,
-      "sampleSize": 1,
-      "confidence": "low"
+      "trendChangePct": -1.41,
+      "trendIndex": -1.41,
+      "dedupedJobCount": 2,
+      "salaryChangePct": 27.27,
+      "sampleSize": 2,
+      "confidence": "medium"
     },
     {
       "careerFamilyId": "product-operations",
@@ -185,10 +185,10 @@
     {
       "careerFamilyId": "customer-success",
       "careerFamilyName": "Customer Success",
-      "trendChangePct": -33.99,
-      "trendIndex": -33.99,
+      "trendChangePct": -42.22,
+      "trendIndex": -42.22,
       "dedupedJobCount": 1,
-      "salaryChangePct": -4.55,
+      "salaryChangePct": -25,
       "sampleSize": 1,
       "confidence": "low"
     },
@@ -297,6 +297,16 @@
   ],
   "losers": [
     {
+      "careerFamilyId": "customer-success",
+      "careerFamilyName": "Customer Success",
+      "trendChangePct": -42.22,
+      "trendIndex": -42.22,
+      "dedupedJobCount": 1,
+      "salaryChangePct": -25,
+      "sampleSize": 1,
+      "confidence": "low"
+    },
+    {
       "careerFamilyId": "data-analyst",
       "careerFamilyName": "Data Analyst",
       "trendChangePct": -41.72,
@@ -307,32 +317,22 @@
       "confidence": "low"
     },
     {
-      "careerFamilyId": "customer-success",
-      "careerFamilyName": "Customer Success",
-      "trendChangePct": -33.99,
-      "trendIndex": -33.99,
-      "dedupedJobCount": 1,
-      "salaryChangePct": -4.55,
-      "sampleSize": 1,
-      "confidence": "low"
+      "careerFamilyId": "frontend-engineer",
+      "careerFamilyName": "Frontend Engineer",
+      "trendChangePct": -28.7,
+      "trendIndex": -28.7,
+      "dedupedJobCount": 3,
+      "salaryChangePct": -38.72,
+      "sampleSize": 3,
+      "confidence": "high"
     },
     {
       "careerFamilyId": "product-manager",
       "careerFamilyName": "Product Manager",
-      "trendChangePct": -31.54,
-      "trendIndex": -31.54,
-      "dedupedJobCount": 1,
-      "salaryChangePct": 3.61,
-      "sampleSize": 1,
-      "confidence": "low"
-    },
-    {
-      "careerFamilyId": "frontend-engineer",
-      "careerFamilyName": "Frontend Engineer",
-      "trendChangePct": -24.33,
-      "trendIndex": -24.33,
+      "trendChangePct": -1.41,
+      "trendIndex": -1.41,
       "dedupedJobCount": 2,
-      "salaryChangePct": 3.76,
+      "salaryChangePct": 27.27,
       "sampleSize": 2,
       "confidence": "medium"
     },

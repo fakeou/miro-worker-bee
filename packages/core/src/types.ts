@@ -82,6 +82,30 @@ export interface SkillChanges {
   fastestChanging: string[];
 }
 
+export type OpinionSentimentLabel =
+  | "positive"
+  | "mixed"
+  | "cautious"
+  | "insufficient";
+
+export interface OpinionSignalSnapshot {
+  summaryWindow: "30d";
+  sampleSize: number;
+  sentimentLabel: OpinionSentimentLabel;
+  topThemes: string[];
+  keySignals: string[];
+  evidenceNote: string;
+}
+
+export interface CareerAgentInsight {
+  summaryWindow: "30d";
+  marketSummary: string;
+  opinionSummary: string;
+  riskFlags: string[];
+  transitionHints: string[];
+  confidenceExplanation: string;
+}
+
 export interface AdjacentCareerFamily {
   careerFamilyId: string;
   careerFamilyName: string;
@@ -97,6 +121,8 @@ export interface CareerDetailPayload {
   subroleClusters: SubroleCluster[];
   skillChanges: SkillChanges;
   adjacentCareerFamilies: AdjacentCareerFamily[];
+  opinionSignals: OpinionSignalSnapshot;
+  agentInsights: CareerAgentInsight;
 }
 
 export interface CareersPayload {

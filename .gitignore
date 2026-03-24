@@ -3,3 +3,10 @@ node_modules/
 coverage/
 dist/
 build/
+.env.local
+.env.*.local
+.claude/
+prompts/
+docs/conversation.md
+tmp/*
+!tmp/.gitkeep

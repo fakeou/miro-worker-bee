@@ -2,7 +2,11 @@ import { useEffect, useState } from "react";
 
 import { Link } from "react-router-dom";
 
-import { type MethodologyPayload, loadMethodology } from "../lib/loaders";
+import {
+  DataNotReadyError,
+  type MethodologyPayload,
+  loadMethodology,
+} from "../lib/loaders";
 
 function findNoteByKeywords(
   notes: string[],
@@ -38,6 +42,26 @@ function extractMethodologyNotes(notes: string[]) {
       notes,
       ["trendchangepct", "trendindex"],
       "trendChangePct matches trendIndex in V1 for a single deterministic score.",
+    ),
+    importedSources: findNoteByKeywords(
+      notes,
+      ["imported source categories", "boss-style", "xiaohongshu-style"],
+      "Imported source categories currently include Boss-style job records plus Xiaohongshu-style opinion posts and comments.",
+    ),
+    snapshotDate: findNoteByKeywords(
+      notes,
+      ["fixed snapshot date"],
+      "A fixed snapshot date is used to assign deterministic 7d, 30d, and 90d windows.",
+    ),
+    opinionBoundary: findNoteByKeywords(
+      notes,
+      ["detail-only context", "homepage trend ranking"],
+      "Opinion signals remain detail-only context and do not change homepage trend ranking in V1.",
+    ),
+    offlineInsights: findNoteByKeywords(
+      notes,
+      ["deterministic structured summaries", "live model calls"],
+      "Agent insights are generated offline as deterministic structured summaries rather than live model calls.",
     ),
   };
 }
@@ -80,19 +104,23 @@ function buildKnownLimitations(payload: MethodologyPayload) {
     "V1 uses deterministic, checked-in reference fixtures rather than live market ingestion.",
     notes.salaryFallback,
     notes.singleScore,
+    notes.opinionBoundary,
     "Deduplicated counts compare seeded career families inside fixed windows, so they are directional references rather than full market totals.",
   ];
 }
 
 const sourceCategories = [
-  "Seed job posting fixtures with role, company, location, salary range, and time-window labels.",
+  "Seed job posting fixtures plus imported Boss-style job records for market-layer reference coverage.",
+  "Imported Xiaohongshu-style discussion posts and comments for detail-only opinion signals and supporting evidence.",
   "Career family taxonomy that groups related roles into one comparable homepage card and detail page.",
   "Generated machine-readable payloads for homepage snapshots, career detail payloads, and methodology metadata.",
 ];
 
 export function DataMethodologyPage() {
   const [payload, setPayload] = useState<MethodologyPayload | null>(null);
-  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [status, setStatus] = useState<
+    "loading" | "ready" | "initializing" | "error"
+  >("loading");
 
   useEffect(() => {
     let isActive = true;
@@ -109,12 +137,18 @@ export function DataMethodologyPage() {
         setPayload(nextPayload);
         setStatus("ready");
       })
-      .catch(() => {
+      .catch((error: unknown) => {
         if (!isActive) {
           return;
         }
 
         setPayload(null);
+
+        if (error instanceof DataNotReadyError) {
+          setStatus("initializing");
+          return;
+        }
+
         setStatus("error");
       });
 
@@ -137,6 +171,25 @@ export function DataMethodologyPage() {
 
         <div className="page-alert" role="status">
           Loading methodology...
+        </div>
+      </section>
+    );
+  }
+
+  if (status === "initializing" && !payload) {
+    return (
+      <section className="page-card">
+        <header className="page-header">
+          <p className="page-kicker">Reference methods</p>
+          <h2 className="page-title">Initializing methodology</h2>
+          <p className="page-copy">
+            The data service is generating the first dataset. Methodology notes
+            will appear after initialization completes.
+          </p>
+        </header>
+
+        <div className="page-alert" role="status">
+          Initial data sync is still running.
         </div>
       </section>
     );
@@ -171,6 +224,7 @@ export function DataMethodologyPage() {
 
   const metricDefinitions = buildMetricDefinitions(payload);
   const knownLimitations = buildKnownLimitations(payload);
+  const notes = extractMethodologyNotes(payload.notes);
 
   return (
     <section className="page-card">
@@ -220,12 +274,12 @@ export function DataMethodologyPage() {
           <h3 className="methodology-title">Update cadence</h3>
           <ul className="methodology-list">
             <li>
-              Reference payloads regenerate whenever <code>pnpm build:data</code>{" "}
-              runs.
+              Stored payloads refresh whenever the data service completes a sync.
             </li>
             <li>
               Windowed outputs are published for 7d, 30d, and 90d comparisons.
             </li>
+            <li>{notes.snapshotDate}</li>
             <li>Latest generated methodology payload: {formatUpdatedAt(payload.updatedAt)}.</li>
           </ul>
         </section>
@@ -237,6 +291,16 @@ export function DataMethodologyPage() {
             {knownLimitations.map((item) => (
               <li key={item}>{item}</li>
             ))}
+          </ul>
+        </section>
+
+        <section className="methodology-panel">
+          <p className="placeholder-label">Analysis</p>
+          <h3 className="methodology-title">Detail-only insight rules</h3>
+          <ul className="methodology-list">
+            <li>{notes.importedSources}</li>
+            <li>{notes.offlineInsights}</li>
+            <li>{notes.opinionBoundary}</li>
           </ul>
         </section>
 
@@ -253,13 +317,13 @@ export function DataMethodologyPage() {
             <a className="route-link" href="/repository-readme.md">
               Repository README
             </a>
-            <a className="route-link" href="/data/methodology.json">
+            <a className="route-link" href="/api/methodology">
               Methodology JSON
             </a>
-            <a className="route-link" href="/data/careers.json">
+            <a className="route-link" href="/api/careers">
               Career detail data
             </a>
-            <a className="route-link" href="/data/homepage.30d.json">
+            <a className="route-link" href="/api/homepage/30d">
               Homepage 30d data
             </a>
             <Link className="route-link" to="/">

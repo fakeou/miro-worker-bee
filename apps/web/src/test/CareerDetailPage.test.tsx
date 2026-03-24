@@ -89,6 +89,32 @@ const careersPayload: CareersPayload = {
           careerFamilyName: "Project Manager",
         },
       ],
+      opinionSignals: {
+        summaryWindow: "30d",
+        sampleSize: 4,
+        sentimentLabel: "cautious",
+        topThemes: ["Headcount freeze", "AI workflow pressure"],
+        keySignals: ["More cross-functional delivery expectations"],
+        evidenceNote:
+          "Based on 4 imported Xiaohongshu-style posts and comments in the last 30 days.",
+      },
+      agentInsights: {
+        summaryWindow: "30d",
+        marketSummary:
+          "Market momentum is soft in the 30d window because sample size is thin even though salary movement is still positive.",
+        opinionSummary:
+          "Discussion is cautious and focuses on execution pressure, fewer net-new PM openings, and higher bar expectations.",
+        riskFlags: [
+          "Low market sample size in the current summary window.",
+          "Discussion heat is running ahead of confirmed hiring volume.",
+        ],
+        transitionHints: [
+          "Product Operations is adjacent when coordination and launch work dominate the current role.",
+          "Project Manager is adjacent when delivery ownership outweighs roadmap shaping.",
+        ],
+        confidenceExplanation:
+          "Confidence is limited because the current market window only contains one deduplicated posting.",
+      },
     },
   ],
 };
@@ -218,6 +244,27 @@ describe("CareerDetailPage", () => {
       screen.getByRole("region", {
         name: /skill-change summary/i,
       }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("region", {
+        name: /opinion signals/i,
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/headcount freeze/i)).toBeInTheDocument();
+    expect(screen.getByText(/ai workflow pressure/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole("region", {
+        name: /agent insights/i,
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/market momentum is soft in the 30d window/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/discussion heat is running ahead of confirmed hiring volume/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/product operations is adjacent/i),
     ).toBeInTheDocument();
 
     const uploadButton = screen.getByRole("button", {

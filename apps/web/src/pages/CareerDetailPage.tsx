@@ -2,19 +2,25 @@ import { useEffect, useState } from "react";
 
 import { Link, useParams } from "react-router-dom";
 
+import { AgentInsightsCard } from "../components/AgentInsightsCard";
+import { OpinionSignalsCard } from "../components/OpinionSignalsCard";
 import { SkillChangesCard } from "../components/SkillChangesCard";
 import { SubroleList } from "../components/SubroleList";
 import { TransitionPlaceholder } from "../components/TransitionPlaceholder";
 import { TrendChart } from "../components/TrendChart";
 import { TrendSummary } from "../components/TrendSummary";
-import { type CareerDetailPayload, loadCareers } from "../lib/loaders";
+import {
+  DataNotReadyError,
+  type CareerDetailPayload,
+  loadCareers,
+} from "../lib/loaders";
 
 export function CareerDetailPage() {
   const { careerId } = useParams();
   const [career, setCareer] = useState<CareerDetailPayload | null>(null);
-  const [status, setStatus] = useState<"loading" | "ready" | "error" | "missing">(
-    "loading",
-  );
+  const [status, setStatus] = useState<
+    "loading" | "ready" | "initializing" | "error" | "missing"
+  >("loading");
 
   useEffect(() => {
     let isActive = true;
@@ -46,12 +52,18 @@ export function CareerDetailPage() {
         setCareer(nextCareer);
         setStatus("ready");
       })
-      .catch(() => {
+      .catch((error: unknown) => {
         if (!isActive) {
           return;
         }
 
         setCareer(null);
+
+        if (error instanceof DataNotReadyError) {
+          setStatus("initializing");
+          return;
+        }
+
         setStatus("error");
       });
 
@@ -75,6 +87,16 @@ export function CareerDetailPage() {
       <section className="page-card detail-page">
         <div className="page-alert" role="alert">
           Career detail data could not be loaded.
+        </div>
+      </section>
+    );
+  }
+
+  if (status === "initializing") {
+    return (
+      <section className="page-card detail-page">
+        <div className="page-alert" role="status">
+          Initial data sync is still running. Career detail will appear once the first dataset is ready.
         </div>
       </section>
     );
@@ -134,6 +156,8 @@ export function CareerDetailPage() {
         </div>
 
         <SkillChangesCard skillChanges={career.skillChanges} />
+        <OpinionSignalsCard opinionSignals={career.opinionSignals} />
+        <AgentInsightsCard agentInsights={career.agentInsights} />
 
         <aside className="detail-panel detail-methodology-panel">
           <div className="detail-panel-header">
